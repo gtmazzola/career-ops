@@ -1798,6 +1798,17 @@
 - [x] #771 | https://unvacancies.org/jobs/consultant-to-support-directorate-for-climate-change-and-sustainable-development-IC-50429 | UNDP | Consultant – Climate Change and Sustainable Development (Montenegro) | 3.8/5 | PDF (no)
 - [x] #772 | https://careers.unops.org/careersmarketplace/JobDetail?jobId=2395 | UNOPS Bangkok | Project Management Support Associate (SEAETP Bangkok) | 2.5/5 | PDF (no)
 - [x] #773 | https://jobs.sea.deloitte.com/job/Bangkok-A%26A-Consultant-Senior-Consultant-%28Accounting-%26-Reporting-Assurance%29/1060032766/ | Deloitte Bangkok | A&A Consultant – Accounting & Reporting Assurance (Bangkok) | 1.5/5 | PDF (no)
+- [ ] https://careers.unido.org/job/Davao-City-Technical-Specialist-Industrial-Development/1363474955/ | UNIDO | Technical Specialist - Industrial Development (Davao, Philippines)
+- [ ] https://jobs.unicef.org/cw/en-us/job/588697/individual-consultant-climate-and-environment-consultant-unicef-regional-office-for-south-asia-remote-working | UNICEF | Individual Consultant - Climate and Environment (South Asia, remote)
+- [ ] https://www.climatepolicyinitiative.org/career/analyst-just-transition/ | CPI | Analyst - Just Transition
+- [ ] https://www.aiib.org/en/opportunities/career/job-vacancies/staff/job-details/senior-specialist-climate15.html | AIIB | (Senior) Specialist - Climate (Beijing)
+- [ ] https://www.aiib.org/en/opportunities/career/job-vacancies/staff/job-details/environment-specialist29.html | AIIB | Environment Specialist (Beijing)
+- [ ] https://www.adb.org/careers/260795 | ADB | Adaptation Solutions Specialist - Transport
+- [ ] https://www.adb.org/careers/260980 | ADB | Senior Infrastructure Specialist
+- [ ] https://www.adb.org/careers/260721 | ADB | Senior Financing Partnerships Assistant
+- [ ] https://untalent.org/jobs/programme-management-officer-1362 | UNEP | Programme Management Officer
+- [ ] https://untalent.org/jobs/e-t-consultant-industry-analysis | World Bank | E T Consultant - Industry Analysis
+- [ ] https://www.developmentaid.org/jobs/view/1781243/consultant-grade-2-environment-planning | DevelopmentAid | Consultant - Environment Planning
 
 ## Procesadas
 
