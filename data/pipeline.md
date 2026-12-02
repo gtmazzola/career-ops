@@ -2,6 +2,20 @@
 
 ## Pendientes
 
+<!-- Scan 2026-12-02 — Scheduled portal scan -->
+- [ ] https://www.impactpool.org/jobs/1221587 | UNDP | Regional Energy Policy Analyst (Bangkok Regional Hub)
+- [ ] https://www.impactpool.org/jobs/1194281 | GGGI | HQ: Climate Policy & Research Consultant
+- [ ] https://impactpool.org/jobs/1232939 | UNOPS | Programme Management Senior Analyst
+- [ ] https://impactpool.org/jobs/1212367 | GGGI | Associate, Carbon Finance Department
+- [ ] https://impactpool.org/jobs/1219055 | ACE Partners | Clean Energy/Environment Analyst (Asia-Pacific)
+- [ ] https://www.impactpool.org/jobs/1235977 | ADB | Sustainable Solutions Officer (Thimphu)
+- [ ] https://www.unjobnet.org/jobs/detail/undp-energy-analyst-open-to-all-applicants-87699201 | UNDP | Energy Analyst
+- [ ] https://climatechangejobs.com/jobs/207092806-consulting-senior-associate-corporate-sustainability-climate-change | ERM | Consulting Senior Associate, Corporate Sustainability & Climate Change
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=3903 | UNOPS | Programme Support Specialist
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=1861 | UNOPS | Project Officer (UNEP Technology Needs Assessment, Copenhagen)
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=3817 | UNOPS | Project Management Support Officer (home-based retainer)
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2023 | UNOPS | Project Management Support Officer (Development & Special Initiatives)
+- [ ] https://careers.unido.org/job/Home-Based-Senior-Industrial-Corridor-Development-Consultant/1369619155/ | UNIDO | Senior Industrial Corridor Development Consultant (home-based)
 <!-- Scan 2026-11-28 — Scheduled portal scan -->
 - [ ] https://careers.unido.org/job/THA-Other-cities-National-Project-Assistant/1376449155/ | UNIDO | National Project Assistant (Thailand) [nationals/permanent residents only]
 - [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2929 | UNOPS | Climate Finance Specialist (Kyrgyz Republic)
