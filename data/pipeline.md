@@ -2,6 +2,11 @@
 
 ## Pendientes
 
+<!-- Scan 2026-12-03 — Scheduled portal scan -->
+- [ ] https://www.impactpool.org/jobs/1248519 | Unknown | Climate Sustainability Policy Analyst (Req 37231 — verify org/location)
+- [ ] https://www.impactpool.org/jobs/1248383 | World Bank | Investment Officer, Energy Investments, Solutions & Impact
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Officer/4099 | UNOPS | Project Management Support Senior Officer
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Officer/4077 | UNOPS | Project Management Support Senior Officer
 <!-- Scan 2026-12-02 — Scheduled portal scan -->
 - [ ] https://www.impactpool.org/jobs/1221587 | UNDP | Regional Energy Policy Analyst (Bangkok Regional Hub)
 - [ ] https://www.impactpool.org/jobs/1194281 | GGGI | HQ: Climate Policy & Research Consultant
