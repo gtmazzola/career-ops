@@ -2,6 +2,36 @@
 
 ## Pendientes
 
+<!-- Scan 2026-12-04 — Scheduled portal scan -->
+- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1365510555/ | UNIDO | Industrial Development Officer
+- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1352426455/ | UNIDO | Industrial Development Officer (Vienna)
+- [ ] https://careers.unido.org/job/Vienna-Associate-Technical-Expert/1349233655/ | UNIDO | Associate Technical Expert
+- [ ] https://careers.unido.org/job/Vienna-Monitoring-and-Evaluation-Specialist/1349795655/ | UNIDO | Monitoring and Evaluation Specialist
+- [ ] https://careers.unido.org/job/davao-city-technical-specialist-industrial-development/1363474955/ | UNIDO | Technical Specialist – Industrial Development (Davao)
+- [ ] https://careers.unido.org/job/Vienna-Strategic-Partnerships-Research-Specialist/1364633055/ | UNIDO | Strategic Partnerships Research Specialist
+- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30718 | UNOPS | Programme Management Analyst (Fund Management)
+- [ ] https://www.unjobnet.org/jobs/detail/unops-proposal-development-senior-analyst-90592348 | UNOPS | Proposal Development Senior Analyst
+- [ ] https://www.adb.org/careers/260970 | ADB | Operations Analyst (CCSD)
+- [ ] https://www.adb.org/careers/260683 | ADB | Associate Operations Officer
+- [ ] https://www.adb.org/careers/260870 | ADB | Young Professional
+- [ ] https://www.adb.org/careers/260856 | ADB | Climate Change Officer (Adaptation)
+- [ ] https://careers.gggi.org/vacancy/climate-finance-senior-associate-614201.html | GGGI | Climate Finance Senior Associate
+- [ ] https://careers.gggi.org/vacancy/climate-finance-senior-associate-611124.html | GGGI | Climate Finance Senior Associate (2)
+- [ ] https://careers.gggi.org/vacancy/junior-consultant-africa-regional-office-aro-604169.html | GGGI | Junior Consultant (Africa Regional Office)
+- [ ] https://www.impactpool.org/jobs/1248072 | GGGI | MEL Associate
+- [ ] https://www.impactpool.org/jobs/1245157 | GGGI | National Carbon Footprint Consultant
+- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Climate-Investment-Analyst-Consultant/1425001933/ | GCF | Climate Investment Analyst Consultant
+- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Climate-Investment-Associate%28Pacific-and-Asian-SIDS%29/1389797133/ | GCF | Climate Investment Associate (Pacific and Asian SIDS)
+- [ ] https://unjobs.org/vacancies/1780662512743 | SEI Asia | Research Associate – Water and Energy Modelling
+- [ ] https://www.sei.org/people/jobs/project-finance-officer-asia/ | SEI Asia | Project Finance Officer Asia
+- [ ] https://www.thai-german-cooperation.info/wp-content/uploads/2026/07/Job-Announcement_GCF-Thai-Rice_Carbon-Markets-Advisor_260722.pdf | GIZ Thailand | Carbon Markets Advisor (GCF Thai Rice)
+- [ ] https://www.thai-german-cooperation.info/wp-content/uploads/2026/07/Job-Announcement_GCF-Thai-Rice_ONEP-Advisor_260722.pdf | GIZ Thailand | ONEP Advisor (GCF Thai Rice)
+- [ ] https://www.impactpool.org/jobs/1248281 | UNDP | Climate Consultant (Bangkok, UN-REDD)
+- [ ] https://www.impactpool.org/jobs/1205069 | UNDP/GGGI | Consultant – Building Readiness for Transition Finance (Thailand)
+- [ ] https://jobs.lever.co/terrascope/e03bd0f3-a3d7-4bd7-8d29-cc06471ed8ca | Terrascope | Associate, Climate Solutions
+- [ ] https://careers.slng.com.sg/job/Singapore-Analyst-%28Sustainability%29/48943244 | SLNG | Analyst (Sustainability)
+- [ ] https://www.climatechangecareers.com/job/erm/bangkok-thailand/climate-consultant/ | ERM Bangkok | Climate Consultant
+- [ ] https://www.foundit.my/job/consulting-associate-corporate-sustainability-and-climate-change-erm-malaysia-48774170 | ERM Malaysia | Consulting Associate – Corporate Sustainability & Climate Change
 <!-- Scan 2026-12-03 — Scheduled portal scan -->
 - [ ] https://www.impactpool.org/jobs/1248519 | Unknown | Climate Sustainability Policy Analyst (Req 37231 — verify org/location)
 - [ ] https://www.impactpool.org/jobs/1248383 | World Bank | Investment Officer, Energy Investments, Solutions & Impact
