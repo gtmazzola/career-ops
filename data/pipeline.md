@@ -3,16 +3,6 @@
 ## Pendientes
 
 <!-- Scan 2026-12-04 — Scheduled portal scan -->
-- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1365510555/ | UNIDO | Industrial Development Officer
-- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1352426455/ | UNIDO | Industrial Development Officer (Vienna)
-- [ ] https://careers.unido.org/job/Vienna-Associate-Technical-Expert/1349233655/ | UNIDO | Associate Technical Expert
-- [ ] https://careers.unido.org/job/Vienna-Monitoring-and-Evaluation-Specialist/1349795655/ | UNIDO | Monitoring and Evaluation Specialist
-- [ ] https://careers.unido.org/job/davao-city-technical-specialist-industrial-development/1363474955/ | UNIDO | Technical Specialist – Industrial Development (Davao)
-- [ ] https://careers.unido.org/job/Vienna-Strategic-Partnerships-Research-Specialist/1364633055/ | UNIDO | Strategic Partnerships Research Specialist
-- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30718 | UNOPS | Programme Management Analyst (Fund Management)
-- [ ] https://www.unjobnet.org/jobs/detail/unops-proposal-development-senior-analyst-90592348 | UNOPS | Proposal Development Senior Analyst
-- [ ] https://www.adb.org/careers/260970 | ADB | Operations Analyst (CCSD)
-- [ ] https://www.adb.org/careers/260683 | ADB | Associate Operations Officer
 - [ ] https://www.adb.org/careers/260870 | ADB | Young Professional
 - [ ] https://www.adb.org/careers/260856 | ADB | Climate Change Officer (Adaptation)
 - [ ] https://careers.gggi.org/vacancy/climate-finance-senior-associate-614201.html | GGGI | Climate Finance Senior Associate
@@ -1860,6 +1850,17 @@
 - [ ] https://www.developmentaid.org/jobs/view/1781243/consultant-grade-2-environment-planning | DevelopmentAid | Consultant - Environment Planning
 
 ## Procesadas
+
+- [x] #639 | https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1365510555/ | UNIDO | Industrial Development Officer (Vienna) | 3.5/5 | PDF ❌
+- [x] #640 | https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1352426455/ | UNIDO | Industrial Development Officer (Vienna, Req 1352426455) | 3.5/5 | PDF ❌
+- [x] #641 | https://careers.unido.org/job/Vienna-Associate-Technical-Expert/1349233655/ | UNIDO | Associate Technical Expert (Vienna) | 3.5/5 | PDF ❌
+- [x] #642 | https://careers.unido.org/job/Vienna-Monitoring-and-Evaluation-Specialist/1349795655/ | UNIDO | Monitoring and Evaluation Specialist (Vienna) | SKIP (P4 too senior) | PDF ❌
+- [x] #643 | https://careers.unido.org/job/davao-city-technical-specialist-industrial-development/1363474955/ | UNIDO | Technical Specialist – Industrial Development (Davao) | SKIP (nationality blocker) | PDF ❌
+- [x] #644 | https://careers.unido.org/job/Vienna-Strategic-Partnerships-Research-Specialist/1364633055/ | UNIDO | Strategic Partnerships Research Specialist (home-based) | SKIP (P4 retainer, expired) | PDF ❌
+- [x] #645 | https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30718 | UNOPS | Programme Management Analyst (Fund Management) | 3.5/5 | PDF ❌
+- [x] #646 | https://www.unjobnet.org/jobs/detail/unops-proposal-development-senior-analyst-90592348 | UNOPS | Proposal Development Senior Analyst (home-based) | 4.0/5 | PDF ❌
+- [x] #647 | https://www.adb.org/careers/260970 | ADB | Operations Analyst (CCSD) | 3.0/5 | PDF ❌
+- [x] #648 | https://www.adb.org/careers/260683 | ADB | Associate Operations Officer (CCSD RCI) | 3.0/5 | PDF ❌
 
 - [x] #524 | https://careers.unido.org/job/Vienna-Project-Coordinator/1352014555/ | UNIDO | Project Coordinator (Vienna) | SKIP (expired Jun 2026) | PDF ❌
 - [x] #525 | https://careers.gggi.org/vacancy/senior-program-officer-circular-economy-waste-600434.html | GGGI | Senior Program Officer – Circular Economy & Waste | 3.5/5 | PDF ❌
