@@ -2,6 +2,40 @@
 
 ## Pendientes
 
+<!-- Scan 2026-12-09 — Scheduled portal scan -->
+- [ ] https://careers.unido.org/job/Vienna-Project-Associate-Industrial-Futures-Talent-Initiative-%28IFTI%29/1347386955 | UNIDO | Project Associate – Industrial Futures Talent Initiative
+- [ ] https://careers.unido.org/job/Vienna-Associate-Technical-Expert/1349233655/ | UNIDO | Associate Technical Expert
+- [ ] https://careers.unido.org/job/davao-city-technical-specialist-industrial-development/1363474955/ | UNIDO | Technical Specialist – Industrial Development (Davao City, Philippines)
+- [ ] https://www.adb.org/careers/260970 | ADB | Operations Analyst (Climate Change & Sustainable Development)
+- [ ] https://www.adb.org/careers/260752 | ADB | Sustainable Solutions Officer
+- [ ] https://www.adb.org/careers/260683 | ADB | Associate Operations Officer
+- [ ] https://www.adb.org/careers/260705 | ADB | Energy Specialist
+- [ ] https://www.adb.org/careers/260717 | ADB | Energy Specialist (Energy Policy)
+- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Monitoring-and-Evaluation-Consultant-%28DMEL%29/1408179833/ | GCF | Monitoring and Evaluation Consultant (DMEL)
+- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Portfolio-Data-&-Results-Consultant/1406759933/ | GCF | Portfolio Data & Results Consultant
+- [ ] https://careers.southpole.com/jobs/5050044-associate-consultant-climate-risks-and-opportunities | South Pole | Associate Consultant – Climate Risks and Opportunities
+- [ ] https://careers.southpole.com/jobs/5121560-associate-consultant-ambition-targets-and-transition | South Pole | Associate Consultant – Ambition, Targets and Transition
+- [ ] https://careers.southpole.com/jobs/5160991-junior-associate-consultant-environmental-impact-accounting | South Pole | Junior Associate Consultant – Environmental Impact Accounting
+- [ ] https://careers.southpole.com/jobs/5645759-junior-associate-environmentalist | South Pole | Junior Associate, Environmentalist
+- [ ] https://unjobs.org/vacancies/1782407112906 | ESCAP | Carbon Finance Specialists Roster (Bangkok)
+- [ ] https://www.wri.org/careers/jobs/research-analyst-power-sector-transition-2026-jr100383 | WRI | Research Analyst – Power Sector Transition
+- [ ] https://www.wri.org/careers/jobs/renewable-energy-investment-analyst-2026-jr100475 | WRI | Renewable Energy Investment Analyst (Jakarta)
+- [ ] https://untalent.org/jobs/junior-analyst-sustainable-public-finance | UN | Junior Analyst – Sustainable Public Finance
+- [ ] https://www.unjobnet.org/jobs/detail/unops-proposal-development-senior-analyst-90592348 | UNOPS | Proposal Development Senior Analyst (home-based, closing ~11 Dec — URGENT)
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=4138 | UNOPS | Minerals-to-Manufacturing Green Industrialization Consultant
+- [ ] https://jobs.unicef.org/cw/en-us/job/588697/individual-consultant-climate-and-environment-consultant-unicef-regional-office-for-south-asia-remote-working | UNICEF | Individual Consultant – Climate and Environment (South Asia, remote)
+- [ ] https://untalent.org/jobs/e-t-consultant-industry-analysis | World Bank | ET Consultant – Industry Analysis
+- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30755 | UNOPS | Technical Senior Analyst – Environmental (Energy Transition, Retainer)
+- [ ] https://jobs.unops.org/pages/viewvacancy/VADetails.aspx?id=30580 | UNOPS | Senior Officer, Energy Intelligence
+- [ ] https://www.impactpool.org/jobs/1223742 | Unknown (Multilateral) | Environment & Sustainability Analyst (Green Finance)
+- [ ] https://www.impactpool.org/jobs/1227068 | Unknown (Multilateral) | Sustainability Reporting Analyst (ISSB/CSRD)
+- [ ] https://www.impactpool.org/jobs/1244970 | Unknown (MDB) | E&S Project Appraisal Analyst
+- [ ] https://www.impactpool.org/jobs/1251515 | UNOPS | Programme/Energy Analyst (Bangkok/Asia ETP context — verify)
+- [ ] https://untalent.org/jobs/ccac-strategy-support-consultant | UNEP | CCAC Strategy Support Consultant
+- [ ] https://untalent.org/jobs/unep-finance-initiative-unep-fi-climate-review-advisor-climate | UNEP FI | Climate Review Advisor
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2912 | UNOPS | Climate Senior Analyst – Buildings (Copenhagen)
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2590 | UNOPS | Technical Senior Analyst – Environmental (Manila, SE Asia ETP, Retainer)
+- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2123 | UNOPS | Climate Finance Analyst (Viet Nam)
 <!-- Scan 2026-12-04 — Scheduled portal scan -->
 - [ ] https://www.adb.org/careers/260870 | ADB | Young Professional
 - [ ] https://www.adb.org/careers/260856 | ADB | Climate Change Officer (Adaptation)
