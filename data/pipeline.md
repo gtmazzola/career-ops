@@ -2,6 +2,40 @@
 
 ## Pendientes
 
+<!-- Scan 2026-12-10 — Scheduled portal scan -->
+- [ ] https://careers.unido.org/job/vienna-industrial-development-officer/1365510555/ | UNIDO | Industrial Development Officer
+- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Expert-%28Roster%29/1361843055/ | UNIDO | Industrial Development Expert (Roster)
+- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Expert/1348183155 | UNIDO | Industrial Development Expert
+- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1335293255 | UNIDO | Industrial Development Officer (Vienna)
+- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1352426455/ | UNIDO | Industrial Development Officer (Vienna, 2nd)
+- [ ] https://careers.unido.org/job/Vienna-Monitoring-and-Evaluation-Specialist/1349795655/ | UNIDO | Monitoring and Evaluation Specialist
+- [ ] https://careers.unido.org/job/Vienna-Project-Associate/1353344655/ | UNIDO | Project Associate
+- [ ] https://careers.unido.org/job/Vienna-Partnerships-Coordinator/1359254155/ | UNIDO | Partnerships Coordinator
+- [ ] https://careers.unido.org/job/Home-Based-Strategic-Partnerships-Research-Specialist/1364633055/ | UNIDO | Strategic Partnerships Research Specialist
+- [ ] https://www.unjobnet.org/jobs/detail/undp-renewable-energy-analyst-open-to-internal-and-external-applicants-91287792 | UNDP | Renewable Energy Analyst
+- [ ] https://www.unjobnet.org/jobs/detail/undp-programme-analyst-transparency-global-support-programme-open-to-all-applica-89540567 | UNDP | Programme Analyst – Transparency Global Support Programme
+- [ ] https://www.impactpool.org/jobs/1241630 | UNDP | Climate Policy Analyst (Bangkok)
+- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30888 | UNOPS | PMO Senior Analyst
+- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30718 | UNOPS | Programme Management Analyst (Fund Management)
+- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Implementation-%26-Monitoring-Consultant/1366121433 | GCF | Implementation & Monitoring Consultant
+- [ ] https://www.impactpool.org/jobs/1239767 | GCF | Climate Investment Analyst – Consultant
+- [ ] https://www.impactpool.org/jobs/1201492 | GGGI | Sustainable Energy Senior Associate
+- [ ] https://impactpool.org/jobs/1212777 | GGGI | Article 6 – Restoration Permanence Analysis Consultant
+- [ ] https://www.impactpool.org/jobs/1233332 | UNEP | Climate Finance Specialist (Bangkok, 7-month)
+- [ ] https://www.impactpool.org/jobs/1251081 | Clean Air Fund | Breathe Cities Programme Analyst (Bangkok)
+- [ ] https://untalent.org/jobs/consultant-on-regional-climate-action | UNESCAP | Consultant on Regional Climate Action
+- [ ] https://unjobs.org/vacancies/1782863278282 | UNDP | Programme Support Specialist/SGP (Bonn)
+- [ ] https://jobs.unicef.org/cw/zh-s/job/595405/climate-adaptation-economics-consultant-global-practice-climate-environment-gpd-bangkok-thailand-homebased-with-no-travel-8-months-595405 | UNICEF | Climate Adaptation Economics Consultant (Bangkok)
+- [ ] https://jobs.unicef.org/en-us/job/592960/climate-resilient-education-consultant-gpd-education-bangkok-thailand-remote-592960 | UNICEF | Climate Resilient Education Consultant (Bangkok)
+- [ ] https://www.unjobnet.org/jobs/detail/unicef-national-climate-policy-consultant-unicef-global-programme-division-gpd-c-91089358 | UNICEF | National Climate Policy Consultant (Bangkok) ⚠️ closes 13 Dec 2026
+- [ ] https://unvacancies.org/jobs/international-sustainable-energy-consultant-global-programme-division-gpd-climate-resilience-section-F-596727 | UNICEF | International Sustainable Energy Consultant
+- [ ] https://unvacancies.org/jobs/climate-and-energy-consultant-climate-resilience-coe-section-1-year-bangkok-thailand-internationals-F-596892 | UNICEF | Climate and Energy Consultant (Bangkok, 1 year)
+- [ ] https://untalent.org/jobs/junior-consultant-environmental-affairs-1 | UN | Junior Consultant – Environmental Affairs
+- [ ] https://careers.msci.com/job/data-and-operations/makati-city-manila/climate-data-specialist-analyst/2026-5735 | MSCI | Climate Data Specialist - Analyst (Manila)
+- [ ] https://careers.msci.com/job/sales-and-relationship-management/tokyo/sustainability-climate-consultant/2026-5608 | MSCI | Sustainability & Climate Consultant (Tokyo)
+- [ ] https://www.impactpool.org/jobs/1120348 | Asia Clean Energy Partners | Clean Energy/Environment Analyst
+- [ ] https://rejobs.org/en/renewable-energy-jobs/94385-associate-professional-project-finance-irena-international-renewable-energy-agency | IRENA | Associate Professional – Project Finance
+
 <!-- Scan 2026-12-09 — Scheduled portal scan -->
 - [ ] https://careers.unido.org/job/Vienna-Project-Associate-Industrial-Futures-Talent-Initiative-%28IFTI%29/1347386955 | UNIDO | Project Associate – Industrial Futures Talent Initiative
 - [ ] https://careers.unido.org/job/Vienna-Associate-Technical-Expert/1349233655/ | UNIDO | Associate Technical Expert
