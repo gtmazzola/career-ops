@@ -3,16 +3,6 @@
 ## Pendientes
 
 <!-- Scan 2026-12-10 — Scheduled portal scan -->
-- [ ] https://careers.unido.org/job/vienna-industrial-development-officer/1365510555/ | UNIDO | Industrial Development Officer
-- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Expert-%28Roster%29/1361843055/ | UNIDO | Industrial Development Expert (Roster)
-- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Expert/1348183155 | UNIDO | Industrial Development Expert
-- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1335293255 | UNIDO | Industrial Development Officer (Vienna)
-- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1352426455/ | UNIDO | Industrial Development Officer (Vienna, 2nd)
-- [ ] https://careers.unido.org/job/Vienna-Monitoring-and-Evaluation-Specialist/1349795655/ | UNIDO | Monitoring and Evaluation Specialist
-- [ ] https://careers.unido.org/job/Vienna-Project-Associate/1353344655/ | UNIDO | Project Associate
-- [ ] https://careers.unido.org/job/Vienna-Partnerships-Coordinator/1359254155/ | UNIDO | Partnerships Coordinator
-- [ ] https://careers.unido.org/job/Home-Based-Strategic-Partnerships-Research-Specialist/1364633055/ | UNIDO | Strategic Partnerships Research Specialist
-- [ ] https://www.unjobnet.org/jobs/detail/undp-renewable-energy-analyst-open-to-internal-and-external-applicants-91287792 | UNDP | Renewable Energy Analyst
 - [ ] https://www.unjobnet.org/jobs/detail/undp-programme-analyst-transparency-global-support-programme-open-to-all-applica-89540567 | UNDP | Programme Analyst – Transparency Global Support Programme
 - [ ] https://www.impactpool.org/jobs/1241630 | UNDP | Climate Policy Analyst (Bangkok)
 - [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30888 | UNOPS | PMO Senior Analyst
@@ -1918,6 +1908,18 @@
 - [ ] https://www.developmentaid.org/jobs/view/1781243/consultant-grade-2-environment-planning | DevelopmentAid | Consultant - Environment Planning
 
 ## Procesadas
+
+<!-- Auto-eval 2026-12-10 -->
+- [x] #639 | https://careers.unido.org/job/vienna-industrial-development-officer/1365510555/ | UNIDO | Industrial Development Officer (Vienna) | 2.5/5 | PDF ❌
+- [x] #640 | https://careers.unido.org/job/Vienna-Industrial-Development-Expert-%28Roster%29/1361843055/ | UNIDO | Industrial Development Expert (Roster) | 2.0/5 | PDF ❌
+- [x] #641 | https://careers.unido.org/job/Vienna-Industrial-Development-Expert/1348183155 | UNIDO | Industrial Development Expert (Energy & Climate) | 2.0/5 | PDF ❌
+- [x] #642 | https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1335293255 | UNIDO | Industrial Development Officer (Vienna, Fixed-Term, CLOSED) | 2.0/5 | PDF ❌
+- [x] #643 | https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1352426455/ | UNIDO | Industrial Development Officer (Vienna, TCS, CLOSED) | 2.0/5 | PDF ❌
+- [x] #644 | https://careers.unido.org/job/Vienna-Monitoring-and-Evaluation-Specialist/1349795655/ | UNIDO | Monitoring and Evaluation Specialist (Vienna, CLOSED) | 2.5/5 | PDF ❌
+- [x] #645 | https://careers.unido.org/job/Vienna-Project-Associate/1353344655/ | UNIDO | Project Associate (Vienna) | 3.8/5 | PDF ❌
+- [x] #646 | https://careers.unido.org/job/Vienna-Partnerships-Coordinator/1359254155/ | UNIDO | Partnerships Coordinator (ESD, CLOSED) | 2.5/5 | PDF ❌
+- [x] #647 | https://careers.unido.org/job/Home-Based-Strategic-Partnerships-Research-Specialist/1364633055/ | UNIDO | Strategic Partnerships Research Specialist (Home-Based, CLOSED) | 2.0/5 | PDF ❌
+- [x] #648 | https://www.unjobnet.org/jobs/detail/undp-renewable-energy-analyst-open-to-internal-and-external-applicants-91287792 | UNDP | Renewable Energy Analyst (Mongolia, nationals only) | 1.5/5 | PDF ❌
 
 - [x] #639 | https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1365510555/ | UNIDO | Industrial Development Officer (Vienna) | 3.5/5 | PDF ❌
 - [x] #640 | https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1352426455/ | UNIDO | Industrial Development Officer (Vienna, Req 1352426455) | 3.5/5 | PDF ❌
