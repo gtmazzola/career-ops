@@ -3,16 +3,16 @@
 ## Pendientes
 
 <!-- Scan 2026-12-10 — Scheduled portal scan -->
-- [ ] https://www.unjobnet.org/jobs/detail/undp-programme-analyst-transparency-global-support-programme-open-to-all-applica-89540567 | UNDP | Programme Analyst – Transparency Global Support Programme
-- [ ] https://www.impactpool.org/jobs/1241630 | UNDP | Climate Policy Analyst (Bangkok)
-- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30888 | UNOPS | PMO Senior Analyst
-- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30718 | UNOPS | Programme Management Analyst (Fund Management)
-- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Implementation-%26-Monitoring-Consultant/1366121433 | GCF | Implementation & Monitoring Consultant
-- [ ] https://www.impactpool.org/jobs/1239767 | GCF | Climate Investment Analyst – Consultant
-- [ ] https://www.impactpool.org/jobs/1201492 | GGGI | Sustainable Energy Senior Associate
-- [ ] https://impactpool.org/jobs/1212777 | GGGI | Article 6 – Restoration Permanence Analysis Consultant
-- [ ] https://www.impactpool.org/jobs/1233332 | UNEP | Climate Finance Specialist (Bangkok, 7-month)
-- [ ] https://www.impactpool.org/jobs/1251081 | Clean Air Fund | Breathe Cities Programme Analyst (Bangkok)
+- [x] #639 | https://www.unjobnet.org/jobs/detail/undp-programme-analyst-transparency-global-support-programme-open-to-all-applica-89540567 | UNDP | Programme Analyst – Transparency Global Support Programme | 3.0/5 | PDF ❌
+- [x] #640 | https://www.impactpool.org/jobs/1241630 | UNDP | Climate Policy Analyst (Bangkok) | 4.3/5 | PDF ❌
+- [x] #641 | https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30888 | UNOPS | PMO Senior Analyst | 2.8/5 | PDF ❌
+- [x] #642 | https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30718 | UNOPS | Programme Management Analyst (Fund Management) | 3.5/5 | PDF ❌
+- [x] #643 | https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Implementation-%26-Monitoring-Consultant/1366121433 | GCF | Implementation & Monitoring Consultant | 1.8/5 | PDF ❌
+- [x] #644 | https://www.impactpool.org/jobs/1239767 | GCF | Climate Investment Analyst – Consultant | 2.8/5 | PDF ❌
+- [x] #645 | https://www.impactpool.org/jobs/1201492 | GGGI | Sustainable Energy Senior Associate | 2.5/5 | PDF ❌
+- [x] #646 | https://impactpool.org/jobs/1212777 | GGGI | Article 6 – Restoration Permanence Analysis Consultant | 2.3/5 | PDF ❌
+- [x] #647 | https://www.impactpool.org/jobs/1233332 | UNEP | Climate Finance Specialist (Bangkok, 7-month) | 3.5/5 | PDF ❌
+- [x] #648 | https://www.impactpool.org/jobs/1251081 | Clean Air Fund | Breathe Cities Programme Analyst (Bangkok) | 3.5/5 | PDF ❌
 - [ ] https://untalent.org/jobs/consultant-on-regional-climate-action | UNESCAP | Consultant on Regional Climate Action
 - [ ] https://unjobs.org/vacancies/1782863278282 | UNDP | Programme Support Specialist/SGP (Bonn)
 - [ ] https://jobs.unicef.org/cw/zh-s/job/595405/climate-adaptation-economics-consultant-global-practice-climate-environment-gpd-bangkok-thailand-homebased-with-no-travel-8-months-595405 | UNICEF | Climate Adaptation Economics Consultant (Bangkok)
