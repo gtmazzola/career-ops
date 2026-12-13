@@ -2827,3 +2827,27 @@
 - [ ] https://www.developmentaid.org/jobs/view/1671483/programme-analyst-ipsa-9-uncdf-bangkok-thailand | UNCDF | Programme Analyst IPSA-9 (Bangkok)
 - [ ] https://www.ungm.org/Public/Notice/311039 | UNDP Bangkok | Consultant – Sponge City and Urban Flood Resilience (Thailand)
 - [ ] https://jobs.unicef.org/en-us/job/593494 | UNICEF Bangkok | Gender and Climate Resilience Consultant
+
+<!-- Scan 2026-12-13 — Scheduled portal scan -->
+- [ ] https://careers.unido.org/job/Vienna-Project-Associate/1327621055 | UNIDO | Project Associate
+- [ ] https://careers.unido.org/job/Vienna-Climate-Innovation-Project-Coordinator-Roster/1158359155 | UNIDO | Climate Innovation Project Coordinator Roster
+- [ ] https://www.wri.org/careers/jobs/black-carbon-analyst-2026-jr100612 | WRI | Black Carbon Analyst
+- [ ] https://www.wri.org/careers/jobs/corporate-energy-transition-specialist-2026-jr100610 | WRI | Corporate Energy Transition Specialist
+- [ ] https://www.thai-german-cooperation.info/wp-content/uploads/2026/01/Job-Announcement_CCMB_Project-Coordinator_260121.pdf | GIZ Thailand | Project Coordinator (CCMB)
+- [ ] https://www.adb.org/careers/260836 | ADB | Safeguards Analyst
+- [ ] https://careers.msci.com/job/data-and-operations/mumbai/sustainability-climate-fixed-income-specialist/2026-5072 | MSCI | Sustainability & Climate Fixed Income Specialist
+- [ ] https://careers.moodys.com/lead-sustainable-finance-associate/job/12306 | Moody's | Lead Sustainable Finance Associate
+- [ ] https://www.ramboll.com/en-apac/careers/2b3a868e-55d3-485c-f97c-08df07d1ed84 | Ramboll | Consultant, Climate Risk (APAC)
+- [ ] https://jobs-tst.arup.com/jobs/sustainability-consultant-climate-advisory-7176 | Arup | Sustainability Consultant – Climate Advisory
+- [ ] https://unvacancies.org/jobs/associate-professional-energy-planning-and-modelling | IRENA | Associate Professional – Energy Planning and Modelling
+- [ ] https://unvacancies.org/jobs/associate-professional-energy-transition-finance-and-policy-A-AP0093 | IRENA | Associate Professional – Energy Transition Finance and Policy
+- [ ] https://www.adb.org/careers/260623 | ADB | Markets Development Advisory Specialist
+- [ ] https://careers.apac.deloitte.com/Taiwan/job/Consultant-Sustainability-Trend-Research-and-Analysis%EF%BC%8DAssurance%EF%BC%8DA%26A/585-en_US | Deloitte Taiwan | Consultant – Sustainability Trend Research and Analysis
+- [ ] https://careers.apac.deloitte.com/Taiwan/job/Consultant-Corporate-Sustainability%EF%BC%8DAssurance%EF%BC%8DA%26A/574-en_US | Deloitte Taiwan | Consultant – Corporate Sustainability
+- [ ] https://auroraer.com/jobs/research-associate/ | Aurora Energy Research | Research Associate
+- [ ] https://www.terra.do/climate-jobs/job-board/environmental-consultant-analyst-8340860 | Climate Analytics (via terra.do) | Environmental Consultant (Analyst)
+- [ ] https://unvacancies.org/jobs/associate-professional-geospatial-analyst-A-AP0084 | IRENA | Associate Professional – Geospatial Analyst
+- [ ] https://ats.rippling.com/verra-opportunities/jobs/788c72a1-4c33-492f-86eb-9569f090f661 | Verra | Digital MRV Solutions Specialist
+- [ ] https://www.adb.org/careers/261117 | ADB | Senior Regional Cooperation Specialist
+- [ ] https://www.ramboll.com/en-apac/careers/1d8eba6c-a2ea-400f-10a7-08df04b4819e | Ramboll | Consultant, Climate Risk
+- [ ] https://careers.moodys.com/en/job/new-york/associate-lead-analyst-1/49841/97096547632 | Moody's | Associate Lead Analyst
