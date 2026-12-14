@@ -2851,3 +2851,6 @@
 - [ ] https://www.adb.org/careers/261117 | ADB | Senior Regional Cooperation Specialist
 - [ ] https://www.ramboll.com/en-apac/careers/1d8eba6c-a2ea-400f-10a7-08df04b4819e | Ramboll | Consultant, Climate Risk
 - [ ] https://careers.moodys.com/en/job/new-york/associate-lead-analyst-1/49841/97096547632 | Moody's | Associate Lead Analyst
+- [ ] https://job-boards.greenhouse.io/paloit/jobs/7118890 | Palo IT | Sustainability and Impact Lead (Bangkok)
+- [ ] https://careers.frasersproperty.com/job/Bangkok-Assistant-Manager%2C-Sustainability-Bang/1064764001/ | Frasers Property | Assistant Manager, Sustainability (Bangkok)
+- [ ] https://careers.unido.org/job/Vienna-Project-Assistant/1360375155/ | UNIDO | Project Assistant (Vienna)
