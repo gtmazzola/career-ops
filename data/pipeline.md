@@ -13,16 +13,16 @@
 - [x] #646 | https://impactpool.org/jobs/1212777 | GGGI | Article 6 – Restoration Permanence Analysis Consultant | 2.3/5 | PDF ❌
 - [x] #647 | https://www.impactpool.org/jobs/1233332 | UNEP | Climate Finance Specialist (Bangkok, 7-month) | 3.5/5 | PDF ❌
 - [x] #648 | https://www.impactpool.org/jobs/1251081 | Clean Air Fund | Breathe Cities Programme Analyst (Bangkok) | 3.5/5 | PDF ❌
-- [ ] https://untalent.org/jobs/consultant-on-regional-climate-action | UNESCAP | Consultant on Regional Climate Action
-- [ ] https://unjobs.org/vacancies/1782863278282 | UNDP | Programme Support Specialist/SGP (Bonn)
-- [ ] https://jobs.unicef.org/cw/zh-s/job/595405/climate-adaptation-economics-consultant-global-practice-climate-environment-gpd-bangkok-thailand-homebased-with-no-travel-8-months-595405 | UNICEF | Climate Adaptation Economics Consultant (Bangkok)
-- [ ] https://jobs.unicef.org/en-us/job/592960/climate-resilient-education-consultant-gpd-education-bangkok-thailand-remote-592960 | UNICEF | Climate Resilient Education Consultant (Bangkok)
-- [ ] https://www.unjobnet.org/jobs/detail/unicef-national-climate-policy-consultant-unicef-global-programme-division-gpd-c-91089358 | UNICEF | National Climate Policy Consultant (Bangkok) ⚠️ closes 13 Dec 2026
-- [ ] https://unvacancies.org/jobs/international-sustainable-energy-consultant-global-programme-division-gpd-climate-resilience-section-F-596727 | UNICEF | International Sustainable Energy Consultant
-- [ ] https://unvacancies.org/jobs/climate-and-energy-consultant-climate-resilience-coe-section-1-year-bangkok-thailand-internationals-F-596892 | UNICEF | Climate and Energy Consultant (Bangkok, 1 year)
-- [ ] https://untalent.org/jobs/junior-consultant-environmental-affairs-1 | UN | Junior Consultant – Environmental Affairs
-- [ ] https://careers.msci.com/job/data-and-operations/makati-city-manila/climate-data-specialist-analyst/2026-5735 | MSCI | Climate Data Specialist - Analyst (Manila)
-- [ ] https://careers.msci.com/job/sales-and-relationship-management/tokyo/sustainability-climate-consultant/2026-5608 | MSCI | Sustainability & Climate Consultant (Tokyo)
+- [x] #649 | https://untalent.org/jobs/consultant-on-regional-climate-action | UNESCAP | Consultant on Regional Climate Action | 3.8/5 | PDF ❌
+- [x] #650 | https://unjobs.org/vacancies/1782863278282 | UNDP | Programme Support Specialist/SGP (Bonn) | 1.5/5 | PDF ❌
+- [x] #651 | https://jobs.unicef.org/cw/zh-s/job/595405/climate-adaptation-economics-consultant-global-practice-climate-environment-gpd-bangkok-thailand-homebased-with-no-travel-8-months-595405 | UNICEF | Climate Adaptation Economics Consultant (Bangkok) | 3.0/5 | PDF ❌
+- [x] #652 | https://jobs.unicef.org/en-us/job/592960/climate-resilient-education-consultant-gpd-education-bangkok-thailand-remote-592960 | UNICEF | Climate Resilient Education Consultant (Bangkok) | 2.0/5 | PDF ❌
+- [x] #653 | https://www.unjobnet.org/jobs/detail/unicef-national-climate-policy-consultant-unicef-global-programme-division-gpd-c-91089358 | UNICEF | National Climate Policy Consultant (Bangkok) | 3.5/5 | PDF ❌
+- [x] #654 | https://unvacancies.org/jobs/international-sustainable-energy-consultant-global-programme-division-gpd-climate-resilience-section-F-596727 | UNICEF | International Sustainable Energy Consultant | 2.0/5 | PDF ❌
+- [x] #655 | https://unvacancies.org/jobs/climate-and-energy-consultant-climate-resilience-coe-section-1-year-bangkok-thailand-internationals-F-596892 | UNICEF | Climate and Energy Consultant (Bangkok, 1 year) | 2.0/5 | PDF ❌
+- [x] #656 | https://untalent.org/jobs/junior-consultant-environmental-affairs-1 | UNEP/EMG | Junior Consultant – Environmental Affairs | 3.5/5 | PDF ❌
+- [x] #657 | https://careers.msci.com/job/data-and-operations/makati-city-manila/climate-data-specialist-analyst/2026-5735 | MSCI | Climate Data Specialist - Analyst (Manila) | 2.8/5 | PDF ❌
+- [x] #658 | https://careers.msci.com/job/sales-and-relationship-management/tokyo/sustainability-climate-consultant/2026-5608 | MSCI | Sustainability & Climate Consultant (Tokyo) | 2.8/5 | PDF ❌
 - [ ] https://www.impactpool.org/jobs/1120348 | Asia Clean Energy Partners | Clean Energy/Environment Analyst
 - [ ] https://rejobs.org/en/renewable-energy-jobs/94385-associate-professional-project-finance-irena-international-renewable-energy-agency | IRENA | Associate Professional – Project Finance
 
