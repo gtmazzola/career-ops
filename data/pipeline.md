@@ -1907,6 +1907,15 @@
 - [ ] https://untalent.org/jobs/e-t-consultant-industry-analysis | World Bank | E T Consultant - Industry Analysis
 - [ ] https://www.developmentaid.org/jobs/view/1781243/consultant-grade-2-environment-planning | DevelopmentAid | Consultant - Environment Planning
 
+<!-- Scan 2026-12-15 — Scheduled portal scan -->
+- [ ] https://www.wri.org/careers/jobs/clean-energy-associate-2026-jr100592 | WRI | Clean Energy Associate
+- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Portfolio-Data-%26-Results-Consultant/1406759933/ | GCF | Portfolio Data and Results Consultant
+- [ ] https://www.impactpool.org/jobs/1228120 | ADB | Energy Specialist
+- [ ] https://www.impactpool.org/jobs/1197085 | ADB | Project Officer (Energy)
+- [ ] https://careers.ey.com/ey/job/Bangkok-Strategy-and-Transactions-Infrastructure-Advisory-%28Consultant%29-1-10110/1367159233/ | EY Thailand | Strategy and Transactions Infrastructure Advisory Consultant
+- [ ] https://untalent.org/jobs/energy-finance-expert | UNESCAP | Energy Finance Expert
+- [ ] https://taraclimate.impactpool.org/vacancies/1111041 | Tara Climate Foundation | Senior Strategist Clean Energy
+
 ## Procesadas
 
 <!-- Auto-eval 2026-12-10 -->
