@@ -23,18 +23,18 @@
 - [x] #656 | https://untalent.org/jobs/junior-consultant-environmental-affairs-1 | UNEP/EMG | Junior Consultant – Environmental Affairs | 3.5/5 | PDF ❌
 - [x] #657 | https://careers.msci.com/job/data-and-operations/makati-city-manila/climate-data-specialist-analyst/2026-5735 | MSCI | Climate Data Specialist - Analyst (Manila) | 2.8/5 | PDF ❌
 - [x] #658 | https://careers.msci.com/job/sales-and-relationship-management/tokyo/sustainability-climate-consultant/2026-5608 | MSCI | Sustainability & Climate Consultant (Tokyo) | 2.8/5 | PDF ❌
-- [ ] https://www.impactpool.org/jobs/1120348 | Asia Clean Energy Partners | Clean Energy/Environment Analyst
-- [ ] https://rejobs.org/en/renewable-energy-jobs/94385-associate-professional-project-finance-irena-international-renewable-energy-agency | IRENA | Associate Professional – Project Finance
+- [x] #659 | https://www.impactpool.org/jobs/1120348 | Asia Clean Energy Partners | Clean Energy/Environment Analyst | 3.5/5 | PDF ❌
+- [x] #660 | https://rejobs.org/en/renewable-energy-jobs/94385-associate-professional-project-finance-irena-international-renewable-energy-agency | IRENA | Associate Professional – Project Finance | 3.0/5 | PDF ❌
 
 <!-- Scan 2026-12-09 — Scheduled portal scan -->
-- [ ] https://careers.unido.org/job/Vienna-Project-Associate-Industrial-Futures-Talent-Initiative-%28IFTI%29/1347386955 | UNIDO | Project Associate – Industrial Futures Talent Initiative
-- [ ] https://careers.unido.org/job/Vienna-Associate-Technical-Expert/1349233655/ | UNIDO | Associate Technical Expert
-- [ ] https://careers.unido.org/job/davao-city-technical-specialist-industrial-development/1363474955/ | UNIDO | Technical Specialist – Industrial Development (Davao City, Philippines)
-- [ ] https://www.adb.org/careers/260970 | ADB | Operations Analyst (Climate Change & Sustainable Development)
-- [ ] https://www.adb.org/careers/260752 | ADB | Sustainable Solutions Officer
-- [ ] https://www.adb.org/careers/260683 | ADB | Associate Operations Officer
-- [ ] https://www.adb.org/careers/260705 | ADB | Energy Specialist
-- [ ] https://www.adb.org/careers/260717 | ADB | Energy Specialist (Energy Policy)
+- [x] #661 | https://careers.unido.org/job/Vienna-Project-Associate-Industrial-Futures-Talent-Initiative-%28IFTI%29/1347386955 | UNIDO | Project Associate – Industrial Futures Talent Initiative | 2.0/5 | PDF ❌
+- [x] #662 | https://careers.unido.org/job/Vienna-Associate-Technical-Expert/1349233655/ | UNIDO | Associate Technical Expert | 3.0/5 | PDF ❌
+- [x] #663 | https://careers.unido.org/job/davao-city-technical-specialist-industrial-development/1363474955/ | UNIDO | Technical Specialist – Industrial Development (Davao City, Philippines) | 1.5/5 | PDF ❌
+- [x] #664 | https://www.adb.org/careers/260970 | ADB | Operations Analyst (Climate Change & Sustainable Development) | 3.5/5 | PDF ❌
+- [x] #665 | https://www.adb.org/careers/260752 | ADB | Sustainable Solutions Officer | 3.0/5 | PDF ❌
+- [x] #666 | https://www.adb.org/careers/260683 | ADB | Associate Operations Officer | 3.5/5 | PDF ❌
+- [x] #667 | https://www.adb.org/careers/260705 | ADB | Energy Specialist | 2.0/5 | PDF ❌
+- [x] #668 | https://www.adb.org/careers/260717 | ADB | Energy Specialist (Energy Policy) | 2.0/5 | PDF ❌
 - [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Monitoring-and-Evaluation-Consultant-%28DMEL%29/1408179833/ | GCF | Monitoring and Evaluation Consultant (DMEL)
 - [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Portfolio-Data-&-Results-Consultant/1406759933/ | GCF | Portfolio Data & Results Consultant
 - [ ] https://careers.southpole.com/jobs/5050044-associate-consultant-climate-risks-and-opportunities | South Pole | Associate Consultant – Climate Risks and Opportunities
