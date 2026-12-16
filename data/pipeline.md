@@ -35,16 +35,16 @@
 - [x] #666 | https://www.adb.org/careers/260683 | ADB | Associate Operations Officer | 3.5/5 | PDF ❌
 - [x] #667 | https://www.adb.org/careers/260705 | ADB | Energy Specialist | 2.0/5 | PDF ❌
 - [x] #668 | https://www.adb.org/careers/260717 | ADB | Energy Specialist (Energy Policy) | 2.0/5 | PDF ❌
-- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Monitoring-and-Evaluation-Consultant-%28DMEL%29/1408179833/ | GCF | Monitoring and Evaluation Consultant (DMEL)
-- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Portfolio-Data-&-Results-Consultant/1406759933/ | GCF | Portfolio Data & Results Consultant
-- [ ] https://careers.southpole.com/jobs/5050044-associate-consultant-climate-risks-and-opportunities | South Pole | Associate Consultant – Climate Risks and Opportunities
-- [ ] https://careers.southpole.com/jobs/5121560-associate-consultant-ambition-targets-and-transition | South Pole | Associate Consultant – Ambition, Targets and Transition
-- [ ] https://careers.southpole.com/jobs/5160991-junior-associate-consultant-environmental-impact-accounting | South Pole | Junior Associate Consultant – Environmental Impact Accounting
-- [ ] https://careers.southpole.com/jobs/5645759-junior-associate-environmentalist | South Pole | Junior Associate, Environmentalist
-- [ ] https://unjobs.org/vacancies/1782407112906 | ESCAP | Carbon Finance Specialists Roster (Bangkok)
-- [ ] https://www.wri.org/careers/jobs/research-analyst-power-sector-transition-2026-jr100383 | WRI | Research Analyst – Power Sector Transition
-- [ ] https://www.wri.org/careers/jobs/renewable-energy-investment-analyst-2026-jr100475 | WRI | Renewable Energy Investment Analyst (Jakarta)
-- [ ] https://untalent.org/jobs/junior-analyst-sustainable-public-finance | UN | Junior Analyst – Sustainable Public Finance
+- [x] #639 | https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Monitoring-and-Evaluation-Consultant-%28DMEL%29/1408179833/ | GCF | Monitoring and Evaluation Consultant (DMEL) | 3.8/5 | PDF (no)
+- [x] #640 | https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Portfolio-Data-&-Results-Consultant/1406759933/ | GCF | Portfolio Data & Results Consultant | 3.5/5 | PDF (no)
+- [x] #641 | https://careers.southpole.com/jobs/5050044-associate-consultant-climate-risks-and-opportunities | South Pole | Associate Consultant – Climate Risks and Opportunities | 3.8/5 | PDF (no)
+- [x] #642 | https://careers.southpole.com/jobs/5121560-associate-consultant-ambition-targets-and-transition | South Pole | Associate Consultant – Ambition, Targets and Transition | 4.0/5 | PDF (no)
+- [x] #643 | https://careers.southpole.com/jobs/5160991-junior-associate-consultant-environmental-impact-accounting | South Pole | Junior Associate Consultant – Environmental Impact Accounting | 3.8/5 | PDF (no)
+- [x] #644 | https://careers.southpole.com/jobs/5645759-junior-associate-environmentalist | South Pole | Junior Associate, Environmentalist | 3.0/5 | PDF (no)
+- [x] #645 | https://unjobs.org/vacancies/1782407112906 | ESCAP | Carbon Finance Specialists Roster (Bangkok) | 4.5/5 | PDF (no)
+- [x] #646 | https://www.wri.org/careers/jobs/research-analyst-power-sector-transition-2026-jr100383 | WRI | Research Analyst – Power Sector Transition | 3.5/5 | PDF (no)
+- [x] #647 | https://www.wri.org/careers/jobs/renewable-energy-investment-analyst-2026-jr100475 | WRI | Renewable Energy Investment Analyst (Jakarta) | 3.5/5 | PDF (no)
+- [x] #648 | https://untalent.org/jobs/junior-analyst-sustainable-public-finance | UN | Junior Analyst – Sustainable Public Finance | 3.5/5 | PDF (no)
 - [ ] https://www.unjobnet.org/jobs/detail/unops-proposal-development-senior-analyst-90592348 | UNOPS | Proposal Development Senior Analyst (home-based, closing ~11 Dec — URGENT)
 - [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=4138 | UNOPS | Minerals-to-Manufacturing Green Industrialization Consultant
 - [ ] https://jobs.unicef.org/cw/en-us/job/588697/individual-consultant-climate-and-environment-consultant-unicef-regional-office-for-south-asia-remote-working | UNICEF | Individual Consultant – Climate and Environment (South Asia, remote)
