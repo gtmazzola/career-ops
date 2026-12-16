@@ -2863,3 +2863,17 @@
 - [ ] https://job-boards.greenhouse.io/paloit/jobs/7118890 | Palo IT | Sustainability and Impact Lead (Bangkok)
 - [ ] https://careers.frasersproperty.com/job/Bangkok-Assistant-Manager%2C-Sustainability-Bang/1064764001/ | Frasers Property | Assistant Manager, Sustainability (Bangkok)
 - [ ] https://careers.unido.org/job/Vienna-Project-Assistant/1360375155/ | UNIDO | Project Assistant (Vienna)
+
+<!-- Scan 2026-12-16 — Scheduled portal scan -->
+- [ ] https://unvacancies.org/jobs/consultant-climate-mobility-programme-support-eu-intpa-OM-24399 | IOM Thailand | Consultant – Climate Mobility Programme Support (EU INTPA) ⚡ deadline Dec 21
+- [ ] https://untalent.org/jobs/programme-officer-industry-decarbonization | UNOPS | Programme Officer (Industry Decarbonization)
+- [ ] https://untalent.org/jobs/climate-programme-officer | UNOPS | Climate Programme Officer
+- [ ] https://untalent.org/jobs/energy-officer-green-value-chains | UNOPS | Energy Officer – Green Value Chains
+- [ ] https://untalent.org/jobs/energy-efficiency-and-green-buildings-technical-specialist-retainer-multiple-positions | UNOPS | Energy Efficiency and Green Buildings Technical Specialist (Retainer)
+- [ ] https://untalent.org/jobs/consultant-in-private-sector-engagement-for-climate-change | UNEP | Consultant in Private Sector Engagement for Climate Change
+- [ ] https://untalent.org/jobs/ccac-national-coordinator-for-thailand | UNEP | CCAC National Coordinator for Thailand
+- [ ] https://careers.ey.com/ey/job/Bangkok-Assurance-Climate-Change-and-Sustainability_Staff-%28Fresh-grads-welcome%29-10110/1207201601 | EY Thailand | CCaSS Staff – Fresh Grads (Bangkok)
+- [ ] https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/ | EY Indonesia | Climate Change and Sustainability Services Associate (Jakarta)
+- [ ] https://jobs.norrsken.org/companies/climate-fund-managers/jobs/80691405-esg-associate-asia | Climate Fund Managers | ESG Associate Asia (Singapore/Vietnam/Malaysia)
+- [ ] https://www.climatepolicyinitiative.org/career/analyst-just-transition/ | CPI | Analyst – Just Transition
+- [ ] https://jobs.unops.org/pages/viewvacancy/VADetails.aspx?id=30894 | UNOPS | Project Officer (Retainer)
