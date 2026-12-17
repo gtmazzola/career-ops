@@ -2877,3 +2877,15 @@
 - [ ] https://jobs.norrsken.org/companies/climate-fund-managers/jobs/80691405-esg-associate-asia | Climate Fund Managers | ESG Associate Asia (Singapore/Vietnam/Malaysia)
 - [ ] https://www.climatepolicyinitiative.org/career/analyst-just-transition/ | CPI | Analyst – Just Transition
 - [ ] https://jobs.unops.org/pages/viewvacancy/VADetails.aspx?id=30894 | UNOPS | Project Officer (Retainer)
+
+<!-- Scan 2026-12-17 — Scheduled portal scan -->
+- [ ] https://untalent.org/jobs/associate-environmental-affairs-officer-22 | UNEP | Associate Environmental Affairs Officer
+- [ ] https://untalent.org/jobs/environmental-management-support-consultant | UN | Environmental Management Support Consultant
+- [ ] https://unvacancies.org/jobs/sustainable-development-officer-sectoral-policy-specialist-energy-N-288763 | UN DESA | Sustainable Development Officer – Energy
+- [ ] https://untalent.org/jobs/consultant-for-climate-action-planning | UN | Consultant – Climate Action Planning
+- [ ] https://untalent.org/jobs/climate-mitigation-modelling-consultant | UN | Climate Mitigation Modelling Consultant
+- [ ] https://unhabitat.org/join-us/cities-and-climate-change-consultant-climate-change-and-urban-environment | UN-Habitat | Cities and Climate Change Consultant – Climate Change and Urban Environment
+- [ ] https://unvacancies.org/jobs/cities-and-climate-change-consultant-multilevel-action-and-partnerships-t-290018 | UN-Habitat | Cities and Climate Change Consultant – Multilevel Action and Partnerships ⚡ closes Dec 20
+- [ ] https://unvacancies.org/jobs/cities-and-climate-change-consultant-multilevel-climate-action-and-housing-t-287020 | UN-Habitat | Cities and Climate Change Consultant – Multilevel Climate Action and Housing
+- [ ] https://unvacancies.org/jobs/cities-and-climate-change-consultant-multilevel-action-t-287024 | UN-Habitat | Cities and Climate Change Consultant – Multilevel Action
+- [ ] https://unhabitat.org/join-us/urban-climate-resilience-consultant | UN-Habitat | Urban Climate Resilience Consultant
