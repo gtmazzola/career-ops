@@ -45,16 +45,16 @@
 - [x] #646 | https://www.wri.org/careers/jobs/research-analyst-power-sector-transition-2026-jr100383 | WRI | Research Analyst – Power Sector Transition | 3.5/5 | PDF (no)
 - [x] #647 | https://www.wri.org/careers/jobs/renewable-energy-investment-analyst-2026-jr100475 | WRI | Renewable Energy Investment Analyst (Jakarta) | 3.5/5 | PDF (no)
 - [x] #648 | https://untalent.org/jobs/junior-analyst-sustainable-public-finance | UN | Junior Analyst – Sustainable Public Finance | 3.5/5 | PDF (no)
-- [ ] https://www.unjobnet.org/jobs/detail/unops-proposal-development-senior-analyst-90592348 | UNOPS | Proposal Development Senior Analyst (home-based, closing ~11 Dec — URGENT)
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=4138 | UNOPS | Minerals-to-Manufacturing Green Industrialization Consultant
-- [ ] https://jobs.unicef.org/cw/en-us/job/588697/individual-consultant-climate-and-environment-consultant-unicef-regional-office-for-south-asia-remote-working | UNICEF | Individual Consultant – Climate and Environment (South Asia, remote)
-- [ ] https://untalent.org/jobs/e-t-consultant-industry-analysis | World Bank | ET Consultant – Industry Analysis
-- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30755 | UNOPS | Technical Senior Analyst – Environmental (Energy Transition, Retainer)
-- [ ] https://jobs.unops.org/pages/viewvacancy/VADetails.aspx?id=30580 | UNOPS | Senior Officer, Energy Intelligence
-- [ ] https://www.impactpool.org/jobs/1223742 | Unknown (Multilateral) | Environment & Sustainability Analyst (Green Finance)
-- [ ] https://www.impactpool.org/jobs/1227068 | Unknown (Multilateral) | Sustainability Reporting Analyst (ISSB/CSRD)
-- [ ] https://www.impactpool.org/jobs/1244970 | Unknown (MDB) | E&S Project Appraisal Analyst
-- [ ] https://www.impactpool.org/jobs/1251515 | UNOPS | Programme/Energy Analyst (Bangkok/Asia ETP context — verify)
+- [x] #639 | https://www.unjobnet.org/jobs/detail/unops-proposal-development-senior-analyst-90592348 | UNOPS | Proposal Development Senior Analyst (home-based) | 3.2/5 | PDF (no)
+- [x] #640 | https://careers.unops.org/careersmarketplace/JobDetail?jobId=4138 | UNOPS | Minerals-to-Manufacturing Green Industrialization Consultant | 2.0/5 | PDF (no)
+- [x] #641 | https://jobs.unicef.org/cw/en-us/job/588697/individual-consultant-climate-and-environment-consultant-unicef-regional-office-for-south-asia-remote-working | UNICEF | Individual Consultant – Climate and Environment (South Asia, remote) | 3.0/5 | PDF (no)
+- [!] https://untalent.org/jobs/e-t-consultant-industry-analysis | World Bank | ET Consultant – Industry Analysis | FAILED: confirmed expired Feb 2026 (10+ months); domain network-blocked in cloud session
+- [x] #642 | https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30755 | UNOPS | Technical Senior Analyst – Environmental (Energy Transition, Retainer) | 3.5/5 | PDF (no)
+- [!] https://jobs.unops.org/pages/viewvacancy/VADetails.aspx?id=30580 | UNOPS | Senior Officer, Energy Intelligence | FAILED: confirmed expired Sept 2025 (15+ months); domain network-blocked in cloud session
+- [!] https://www.impactpool.org/jobs/1223742 | EBRD | Environment & Sustainability Analyst (Green Finance) | FAILED: confirmed expired July 19 2026; domain network-blocked in cloud session
+- [!] https://www.impactpool.org/jobs/1227068 | EBRD | Associate Sustainability Reporting (ISSB/CSRD) | FAILED: confirmed expired Aug 11 2026; domain network-blocked in cloud session
+- [x] #643 | https://www.impactpool.org/jobs/1244970 | EBRD | E&S Project Appraisal Analyst | 2.3/5 | PDF (no)
+- [x] #644 | https://www.impactpool.org/jobs/1251515 | UNOPS | Deputy Director – ETP Southeast Asia | 1.0/5 | PDF (no)
 - [ ] https://untalent.org/jobs/ccac-strategy-support-consultant | UNEP | CCAC Strategy Support Consultant
 - [ ] https://untalent.org/jobs/unep-finance-initiative-unep-fi-climate-review-advisor-climate | UNEP FI | Climate Review Advisor
 - [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2912 | UNOPS | Climate Senior Analyst – Buildings (Copenhagen)
