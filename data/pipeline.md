@@ -55,17 +55,17 @@
 - [!] https://www.impactpool.org/jobs/1227068 | EBRD | Associate Sustainability Reporting (ISSB/CSRD) | FAILED: confirmed expired Aug 11 2026; domain network-blocked in cloud session
 - [x] #912 | https://www.impactpool.org/jobs/1244970 | EBRD | E&S Project Appraisal Analyst | 2.3/5 | PDF (no)
 - [x] #913 | https://www.impactpool.org/jobs/1251515 | UNOPS | Deputy Director – ETP Southeast Asia | 1.0/5 | PDF (no)
-- [ ] https://untalent.org/jobs/ccac-strategy-support-consultant | UNEP | CCAC Strategy Support Consultant
-- [ ] https://untalent.org/jobs/unep-finance-initiative-unep-fi-climate-review-advisor-climate | UNEP FI | Climate Review Advisor
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2912 | UNOPS | Climate Senior Analyst – Buildings (Copenhagen)
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2590 | UNOPS | Technical Senior Analyst – Environmental (Manila, SE Asia ETP, Retainer)
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2123 | UNOPS | Climate Finance Analyst (Viet Nam)
+- [!] https://untalent.org/jobs/ccac-strategy-support-consultant | UNEP | CCAC Strategy Support Consultant | FAILED: confirmed expired (deadline 7 Apr 2026); untalent.org network-blocked in cloud session
+- [!] https://untalent.org/jobs/unep-finance-initiative-unep-fi-climate-review-advisor-climate | UNEP FI | Climate Review Advisor | FAILED: confirmed expired (Dec 2025 deadline); untalent.org network-blocked in cloud session
+- [!] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2912 | UNOPS | Climate Senior Analyst – Buildings (Copenhagen) | FAILED: full JD not retrievable (careers.unops.org network-blocked); no closing date confirmed; ICS-9 Copenhagen. Re-run when domain allowed
+- [!] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2590 | UNOPS | Technical Senior Analyst – Environmental (Manila, SE Asia ETP, Retainer) | FAILED: full JD not retrievable (careers.unops.org network-blocked). Re-run when domain allowed
+- [!] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2123 | UNOPS | Climate Finance Analyst (Viet Nam) | FAILED: likely expired (closed Mar 2026) and Viet Nam national/resident only; careers.unops.org network-blocked
 <!-- Scan 2026-12-04 — Scheduled portal scan -->
-- [ ] https://www.adb.org/careers/260870 | ADB | Young Professional
-- [ ] https://www.adb.org/careers/260856 | ADB | Climate Change Officer (Adaptation)
-- [ ] https://careers.gggi.org/vacancy/climate-finance-senior-associate-614201.html | GGGI | Climate Finance Senior Associate
-- [ ] https://careers.gggi.org/vacancy/climate-finance-senior-associate-611124.html | GGGI | Climate Finance Senior Associate (2)
-- [ ] https://careers.gggi.org/vacancy/junior-consultant-africa-regional-office-aro-604169.html | GGGI | Junior Consultant (Africa Regional Office)
+- [!] https://www.adb.org/careers/260870 | ADB | Young Professional | FAILED: full JD not retrievable (adb.org network-blocked). Re-run when domain allowed
+- [!] https://www.adb.org/careers/260856 | ADB | Climate Change Officer (Adaptation) | FAILED: full JD not retrievable (adb.org network-blocked); TL5 India-based, likely ~8 yrs experience required (seniority gap)
+- [!] https://careers.gggi.org/vacancy/climate-finance-senior-associate-614201.html | GGGI | Climate Finance Senior Associate | FAILED: full JD not retrievable (careers.gggi.org network-blocked); country/deadline unconfirmed
+- [!] https://careers.gggi.org/vacancy/climate-finance-senior-associate-611124.html | GGGI | Climate Finance Senior Associate (2) | FAILED: full JD not retrievable (careers.gggi.org network-blocked); country/deadline unconfirmed
+- [!] https://careers.gggi.org/vacancy/junior-consultant-africa-regional-office-aro-604169.html | GGGI | Junior Consultant (Africa Regional Office) | FAILED: full JD not retrievable (careers.gggi.org network-blocked); Africa regional office
 - [ ] https://www.impactpool.org/jobs/1248072 | GGGI | MEL Associate
 - [ ] https://www.impactpool.org/jobs/1245157 | GGGI | National Carbon Footprint Consultant
 - [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Climate-Investment-Analyst-Consultant/1425001933/ | GCF | Climate Investment Analyst Consultant
