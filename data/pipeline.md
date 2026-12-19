@@ -2889,3 +2889,9 @@
 - [ ] https://unvacancies.org/jobs/cities-and-climate-change-consultant-multilevel-climate-action-and-housing-t-287020 | UN-Habitat | Cities and Climate Change Consultant – Multilevel Climate Action and Housing
 - [ ] https://unvacancies.org/jobs/cities-and-climate-change-consultant-multilevel-action-t-287024 | UN-Habitat | Cities and Climate Change Consultant – Multilevel Action
 - [ ] https://unhabitat.org/join-us/urban-climate-resilience-consultant | UN-Habitat | Urban Climate Resilience Consultant
+
+<!-- Scan 2026-12-19 — Scheduled portal scan (unverified freshness; fetch hosts blocked) -->
+- [ ] https://untalent.org/jobs/unep-finance-initiative-unep-fi-sustainable-finance-and-client-facing-banking-professional-1 | UNEP FI | Sustainable Finance and Client-Facing Banking Professional
+- [ ] https://untalent.org/jobs/ct-gsp-transparency-network-coordinator-for-the-asia-network | UNDP/CT-GSP | Transparency Network Coordinator for the Asia Network
+- [ ] https://IEEFA.org/jobs/sustainable-finance-analyst-asia | IEEFA | Sustainable Finance Analyst, Asia
+- [ ] https://www.welcometothejungle.com/cs/companies/enea-consulting/jobs/analyst-sustainable-finance-hk_central-western | Enea Consulting | Analyst Sustainable Finance (Hong Kong)
