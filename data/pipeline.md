@@ -66,16 +66,16 @@
 - [!] https://careers.gggi.org/vacancy/climate-finance-senior-associate-614201.html | GGGI | Climate Finance Senior Associate | FAILED: full JD not retrievable (careers.gggi.org network-blocked); country/deadline unconfirmed
 - [!] https://careers.gggi.org/vacancy/climate-finance-senior-associate-611124.html | GGGI | Climate Finance Senior Associate (2) | FAILED: full JD not retrievable (careers.gggi.org network-blocked); country/deadline unconfirmed
 - [!] https://careers.gggi.org/vacancy/junior-consultant-africa-regional-office-aro-604169.html | GGGI | Junior Consultant (Africa Regional Office) | FAILED: full JD not retrievable (careers.gggi.org network-blocked); Africa regional office
-- [ ] https://www.impactpool.org/jobs/1248072 | GGGI | MEL Associate
-- [ ] https://www.impactpool.org/jobs/1245157 | GGGI | National Carbon Footprint Consultant
-- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Climate-Investment-Analyst-Consultant/1425001933/ | GCF | Climate Investment Analyst Consultant
-- [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Climate-Investment-Associate%28Pacific-and-Asian-SIDS%29/1389797133/ | GCF | Climate Investment Associate (Pacific and Asian SIDS)
-- [ ] https://unjobs.org/vacancies/1780662512743 | SEI Asia | Research Associate – Water and Energy Modelling
-- [ ] https://www.sei.org/people/jobs/project-finance-officer-asia/ | SEI Asia | Project Finance Officer Asia
-- [ ] https://www.thai-german-cooperation.info/wp-content/uploads/2026/07/Job-Announcement_GCF-Thai-Rice_Carbon-Markets-Advisor_260722.pdf | GIZ Thailand | Carbon Markets Advisor (GCF Thai Rice)
-- [ ] https://www.thai-german-cooperation.info/wp-content/uploads/2026/07/Job-Announcement_GCF-Thai-Rice_ONEP-Advisor_260722.pdf | GIZ Thailand | ONEP Advisor (GCF Thai Rice)
-- [ ] https://www.impactpool.org/jobs/1248281 | UNDP | Climate Consultant (Bangkok, UN-REDD)
-- [ ] https://www.impactpool.org/jobs/1205069 | UNDP/GGGI | Consultant – Building Readiness for Transition Finance (Thailand)
+- [!] https://www.impactpool.org/jobs/1248072 | GGGI | MEL Associate | FAILED: search snippet shows deadline 04/12/2026 passed (likely expired); domain network-blocked
+- [!] https://www.impactpool.org/jobs/1245157 | GGGI | National Carbon Footprint Consultant | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
+- [!] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Climate-Investment-Analyst-Consultant/1425001933/ | GCF | Climate Investment Analyst Consultant | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
+- [!] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Climate-Investment-Associate%28Pacific-and-Asian-SIDS%29/1389797133/ | GCF | Climate Investment Associate (Pacific and Asian SIDS) | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
+- [!] https://unjobs.org/vacancies/1780662512743 | SEI Asia | Research Associate – Water and Energy Modelling | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
+- [!] https://www.sei.org/people/jobs/project-finance-officer-asia/ | SEI Asia | Project Finance Officer Asia | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
+- [!] https://www.thai-german-cooperation.info/wp-content/uploads/2026/07/Job-Announcement_GCF-Thai-Rice_Carbon-Markets-Advisor_260722.pdf | GIZ Thailand | Carbon Markets Advisor (GCF Thai Rice) | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
+- [!] https://www.thai-german-cooperation.info/wp-content/uploads/2026/07/Job-Announcement_GCF-Thai-Rice_ONEP-Advisor_260722.pdf | GIZ Thailand | ONEP Advisor (GCF Thai Rice) | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
+- [!] https://www.impactpool.org/jobs/1248281 | UNDP | Climate Consultant (Bangkok, UN-REDD) | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
+- [!] https://www.impactpool.org/jobs/1205069 | UNDP/GGGI | Consultant – Building Readiness for Transition Finance (Thailand) | FAILED: full JD not retrievable (domain network-blocked in cloud session). Re-run when domain allowed
 - [ ] https://jobs.lever.co/terrascope/e03bd0f3-a3d7-4bd7-8d29-cc06471ed8ca | Terrascope | Associate, Climate Solutions
 - [ ] https://careers.slng.com.sg/job/Singapore-Analyst-%28Sustainability%29/48943244 | SLNG | Analyst (Sustainability)
 - [ ] https://www.climatechangecareers.com/job/erm/bangkok-thailand/climate-consultant/ | ERM Bangkok | Climate Consultant
