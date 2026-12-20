@@ -2895,3 +2895,6 @@
 - [ ] https://untalent.org/jobs/ct-gsp-transparency-network-coordinator-for-the-asia-network | UNDP/CT-GSP | Transparency Network Coordinator for the Asia Network
 - [ ] https://IEEFA.org/jobs/sustainable-finance-analyst-asia | IEEFA | Sustainable Finance Analyst, Asia
 - [ ] https://www.welcometothejungle.com/cs/companies/enea-consulting/jobs/analyst-sustainable-finance-hk_central-western | Enea Consulting | Analyst Sustainable Finance (Hong Kong)
+
+<!-- Scan 2026-12-20 — Scheduled portal scan (unverified freshness; WebSearch only, partial query set) -->
+- [ ] https://untalent.org/jobs/climate-change-programming-consultant-asia | UN | Climate Change Programming Consultant– Asia
