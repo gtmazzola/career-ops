@@ -1,10 +1,10 @@
 # Pipeline — Pending Evaluation
 
 ## Pendientes
-- [ ] https://www.eco-business.com/jobs/intelligence-researcher-writer-sg-my-ph-hk/ | Eco-Business | Intelligence Researcher / Writer (SG / MY / PH / HK)
-- [ ] https://www.careers-page.com/azeus-systems-limited/job/QYXW3865 | Azeus Systems | ESG Specialist
-- [ ] https://apply.workable.com/influencemap/jobs/view/041F22D15C.md | InfluenceMap | Analyst, Climate Change Think Tank, Japan-based
-- [ ] https://careers.apac.deloitte.com/Taiwan/job/Consultant-Corporate-Sustainability%EF%BC%8DAssurance%EF%BC%8DA&A/574-en_US | Deloitte Taiwan | Consultant Corporate Sustainability Assurance
+- [!] https://www.eco-business.com/jobs/intelligence-researcher-writer-sg-my-ph-hk/ | Eco-Business | Intelligence Researcher / Writer (SG / MY / PH / HK) | FAILED: JD unretrievable (host blocked by session network policy; WebSearch snippet only, listed 2026-04-20, open status unconfirmed)
+- [!] https://www.careers-page.com/azeus-systems-limited/job/QYXW3865 | Azeus Systems | ESG Specialist | FAILED: JD unretrievable (host blocked; WebSearch shows several Azeus ESG Specialist variants 1-5 yrs exp, cannot identify this posting's requirements)
+- [!] https://apply.workable.com/influencemap/jobs/view/041F22D15C.md | InfluenceMap | Analyst, Climate Change Think Tank, Japan-based | FAILED: JD unretrievable (host blocked; WebSearch snippet only; Japan right-to-work required, open status unconfirmed)
+- [!] https://careers.apac.deloitte.com/Taiwan/job/Consultant-Corporate-Sustainability%EF%BC%8DAssurance%EF%BC%8DA&A/574-en_US | Deloitte Taiwan | Consultant Corporate Sustainability Assurance | FAILED: JD unretrievable (host blocked; WebSearch snippet only; Mandarin 4-skill proficiency required, likely hard blocker)
 
 <!-- Scan 2026-12-10 — Scheduled portal scan -->
 - [x] #639 | https://www.unjobnet.org/jobs/detail/undp-programme-analyst-transparency-global-support-programme-open-to-all-applica-89540567 | UNDP | Programme Analyst – Transparency Global Support Programme | 3.0/5 | PDF ❌
