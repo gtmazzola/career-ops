@@ -1,6 +1,10 @@
 # Pipeline — Pending Evaluation
 
 ## Pendientes
+- [ ] https://www.eco-business.com/jobs/intelligence-researcher-writer-sg-my-ph-hk/ | Eco-Business | Intelligence Researcher / Writer (SG / MY / PH / HK)
+- [ ] https://www.careers-page.com/azeus-systems-limited/job/QYXW3865 | Azeus Systems | ESG Specialist
+- [ ] https://apply.workable.com/influencemap/jobs/view/041F22D15C.md | InfluenceMap | Analyst, Climate Change Think Tank, Japan-based
+- [ ] https://careers.apac.deloitte.com/Taiwan/job/Consultant-Corporate-Sustainability%EF%BC%8DAssurance%EF%BC%8DA&A/574-en_US | Deloitte Taiwan | Consultant Corporate Sustainability Assurance
 
 <!-- Scan 2026-12-10 — Scheduled portal scan -->
 - [x] #639 | https://www.unjobnet.org/jobs/detail/undp-programme-analyst-transparency-global-support-programme-open-to-all-applica-89540567 | UNDP | Programme Analyst – Transparency Global Support Programme | 3.0/5 | PDF ❌
