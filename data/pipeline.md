@@ -6,6 +6,11 @@
 - [!] https://apply.workable.com/influencemap/jobs/view/041F22D15C.md | InfluenceMap | Analyst, Climate Change Think Tank, Japan-based | FAILED: JD unretrievable (host blocked; WebSearch snippet only; Japan right-to-work required, open status unconfirmed)
 - [!] https://careers.apac.deloitte.com/Taiwan/job/Consultant-Corporate-Sustainability%EF%BC%8DAssurance%EF%BC%8DA&A/574-en_US | Deloitte Taiwan | Consultant Corporate Sustainability Assurance | FAILED: JD unretrievable (host blocked; WebSearch snippet only; Mandarin 4-skill proficiency required, likely hard blocker)
 
+<!-- Scan 2026-12-22 — Scheduled portal scan (WebSearch only; fetch hosts blocked, freshness unverified) -->
+- [ ] https://www.greenpeace.org/thailand/?p=58484 | Greenpeace Thailand | Climate and Energy Project Officer (fixed-term; open status unconfirmed)
+- [ ] https://untalent.org/jobs/industrial-development-officer-7 | UNIDO | Industrial Development Officer (unverified)
+- [ ] https://untalent.org/jobs/industrial-development-officer-8 | UNIDO | Industrial Development Officer (unverified)
+
 <!-- Scan 2026-12-10 — Scheduled portal scan -->
 - [x] #639 | https://www.unjobnet.org/jobs/detail/undp-programme-analyst-transparency-global-support-programme-open-to-all-applica-89540567 | UNDP | Programme Analyst – Transparency Global Support Programme | 3.0/5 | PDF ❌
 - [x] #640 | https://www.impactpool.org/jobs/1241630 | UNDP | Climate Policy Analyst (Bangkok) | 4.3/5 | PDF ❌
