@@ -7,9 +7,9 @@
 - [!] https://careers.apac.deloitte.com/Taiwan/job/Consultant-Corporate-Sustainability%EF%BC%8DAssurance%EF%BC%8DA&A/574-en_US | Deloitte Taiwan | Consultant Corporate Sustainability Assurance | FAILED: JD unretrievable (host blocked; WebSearch snippet only; Mandarin 4-skill proficiency required, likely hard blocker)
 
 <!-- Scan 2026-12-22 — Scheduled portal scan (WebSearch only; fetch hosts blocked, freshness unverified) -->
-- [ ] https://www.greenpeace.org/thailand/?p=58484 | Greenpeace Thailand | Climate and Energy Project Officer (fixed-term; open status unconfirmed)
-- [ ] https://untalent.org/jobs/industrial-development-officer-7 | UNIDO | Industrial Development Officer (unverified)
-- [ ] https://untalent.org/jobs/industrial-development-officer-8 | UNIDO | Industrial Development Officer (unverified)
+- [!] https://www.greenpeace.org/thailand/?p=58484 | Greenpeace Thailand | Climate and Energy Project Officer (fixed-term; open status unconfirmed) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
+- [!] https://untalent.org/jobs/industrial-development-officer-7 | UNIDO | Industrial Development Officer (unverified) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
+- [!] https://untalent.org/jobs/industrial-development-officer-8 | UNIDO | Industrial Development Officer (unverified) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
 
 <!-- Scan 2026-12-10 — Scheduled portal scan -->
 - [x] #639 | https://www.unjobnet.org/jobs/detail/undp-programme-analyst-transparency-global-support-programme-open-to-all-applica-89540567 | UNDP | Programme Analyst – Transparency Global Support Programme | 3.0/5 | PDF ❌
@@ -85,14 +85,14 @@
 - [!] https://www.thai-german-cooperation.info/wp-content/uploads/2026/07/Job-Announcement_GCF-Thai-Rice_ONEP-Advisor_260722.pdf | GIZ Thailand | ONEP Advisor (GCF Thai Rice) | FAILED: full JD not retrievable (host network-blocked in cloud session; WebSearch returned no full JD). Re-run when domain allowed
 - [!] https://www.impactpool.org/jobs/1248281 | UNDP | Climate Consultant (Bangkok, UN-REDD) | FAILED: full JD not retrievable (host network-blocked in cloud session; WebSearch returned no full JD). Re-run when domain allowed
 - [!] https://www.impactpool.org/jobs/1205069 | UNDP/GGGI | Consultant – Building Readiness for Transition Finance (Thailand) | FAILED: full JD not retrievable (host network-blocked in cloud session; WebSearch returned no full JD). Re-run when domain allowed
-- [ ] https://jobs.lever.co/terrascope/e03bd0f3-a3d7-4bd7-8d29-cc06471ed8ca | Terrascope | Associate, Climate Solutions
-- [ ] https://careers.slng.com.sg/job/Singapore-Analyst-%28Sustainability%29/48943244 | SLNG | Analyst (Sustainability)
-- [ ] https://www.climatechangecareers.com/job/erm/bangkok-thailand/climate-consultant/ | ERM Bangkok | Climate Consultant
-- [ ] https://www.foundit.my/job/consulting-associate-corporate-sustainability-and-climate-change-erm-malaysia-48774170 | ERM Malaysia | Consulting Associate – Corporate Sustainability & Climate Change
+- [!] https://jobs.lever.co/terrascope/e03bd0f3-a3d7-4bd7-8d29-cc06471ed8ca | Terrascope | Associate, Climate Solutions | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
+- [!] https://careers.slng.com.sg/job/Singapore-Analyst-%28Sustainability%29/48943244 | SLNG | Analyst (Sustainability) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
+- [!] https://www.climatechangecareers.com/job/erm/bangkok-thailand/climate-consultant/ | ERM Bangkok | Climate Consultant | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
+- [!] https://www.foundit.my/job/consulting-associate-corporate-sustainability-and-climate-change-erm-malaysia-48774170 | ERM Malaysia | Consulting Associate – Corporate Sustainability & Climate Change | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
 <!-- Scan 2026-12-03 — Scheduled portal scan -->
-- [ ] https://www.impactpool.org/jobs/1248519 | Unknown | Climate Sustainability Policy Analyst (Req 37231 — verify org/location)
-- [ ] https://www.impactpool.org/jobs/1248383 | World Bank | Investment Officer, Energy Investments, Solutions & Impact
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Officer/4099 | UNOPS | Project Management Support Senior Officer
+- [!] https://www.impactpool.org/jobs/1248519 | Unknown | Climate Sustainability Policy Analyst (Req 37231 — verify org/location) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
+- [!] https://www.impactpool.org/jobs/1248383 | World Bank | Investment Officer, Energy Investments, Solutions & Impact | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
+- [!] https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Officer/4099 | UNOPS | Project Management Support Senior Officer | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippets insufficient, 2026-12-22)
 - [ ] https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Officer/4077 | UNOPS | Project Management Support Senior Officer
 <!-- Scan 2026-12-02 — Scheduled portal scan -->
 - [ ] https://www.impactpool.org/jobs/1221587 | UNDP | Regional Energy Policy Analyst (Bangkok Regional Hub)
