@@ -2907,3 +2907,10 @@
 
 <!-- Scan 2026-12-20 — Scheduled portal scan (unverified freshness; WebSearch only, partial query set) -->
 - [ ] https://untalent.org/jobs/climate-change-programming-consultant-asia | UN | Climate Change Programming Consultant– Asia
+
+<!-- Scan 2026-12-23 — Scheduled portal scan (WebSearch only, partial query set; freshness unverified) -->
+- [ ] https://careers.unido.org/job/Bangkok-National-Project-Coordinator-%28NPC%29/977037955/ | UNIDO | National Project Coordinator (NPC), Bangkok (unverified; cement/concrete decarbonization)
+- [ ] https://impactpool.org/jobs/1180777 | UN (via Impactpool) | Associate Programme Management Officer (unverified)
+- [ ] https://unvacancies.org/jobs/energy-efficiency-specialist-P-288890 | UN | Energy Efficiency Specialist (unverified)
+- [ ] https://careers.argusmedia.com/jobs/8003460-analyst-analytics-research-hydrogen | Argus Media | Analyst (Analytics & Research) – Hydrogen (unverified)
+- [ ] https://jobs.smartrecruiters.com/Verisk/743999901636733-research-analyst-hydrogen | Verisk / Wood Mackenzie | Research Analyst - Hydrogen (unverified)
