@@ -1,6 +1,17 @@
 # Pipeline — Pending Evaluation
 
 ## Pendientes
+<!-- Scan 2026-12-24 — Scheduled portal scan (WebSearch only; fetch hosts blocked, freshness unverified) -->
+- [ ] https://untalent.org/jobs/project-management-support-analyst-7 | UN (untalent) | Project Management Support Analyst
+- [ ] https://untalent.org/jobs/programme-officer-278 | UN (untalent) | Programme Officer
+- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=30208 | UNOPS | Programme Management Advisor (Energy Sector Expert), Retainer
+- [ ] https://jobs.unops.org/Pages/ViewVacancy/VADetails.aspx?id=29918 | UNOPS | Project Management Support Specialist - Climate and Energy
+- [ ] https://untalent.org/jobs/consultant-to-conduct-crisp-study-in-thailand | UNESCAP | Consultant to conduct CRISP study in Thailand
+- [ ] https://untalent.org/jobs/consultant-on-nbs | UNESCAP | Consultant on NBS
+- [ ] https://untalent.org/jobs/resource-management-specialist-1 | UNESCAP | Resource Management Specialist (energy transition)
+- [ ] https://seforall.org/jobs/senior-officer-asean-energy-transition | SEforALL | Senior Officer, ASEAN Energy Transition
+- [ ] https://untalent.org/jobs/associate-climate-change-officer-1 | UN (untalent) | (Associate) Climate Change Officer
+
 - [!] https://www.eco-business.com/jobs/intelligence-researcher-writer-sg-my-ph-hk/ | Eco-Business | Intelligence Researcher / Writer (SG / MY / PH / HK) | FAILED: JD unretrievable (host blocked by session network policy; WebSearch snippet only, listed 2026-04-20, open status unconfirmed)
 - [!] https://www.careers-page.com/azeus-systems-limited/job/QYXW3865 | Azeus Systems | ESG Specialist | FAILED: JD unretrievable (host blocked; WebSearch shows several Azeus ESG Specialist variants 1-5 yrs exp, cannot identify this posting's requirements)
 - [!] https://apply.workable.com/influencemap/jobs/view/041F22D15C.md | InfluenceMap | Analyst, Climate Change Think Tank, Japan-based | FAILED: JD unretrievable (host blocked; WebSearch snippet only; Japan right-to-work required, open status unconfirmed)
