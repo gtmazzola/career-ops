@@ -104,14 +104,14 @@
 - [!] https://www.unjobnet.org/jobs/detail/undp-energy-analyst-open-to-all-applicants-87699201 | UNDP | Energy Analyst | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2026-12-23)
 - [!] https://climatechangejobs.com/jobs/207092806-consulting-senior-associate-corporate-sustainability-climate-change | ERM | Consulting Senior Associate, Corporate Sustainability & Climate Change | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2026-12-23)
 - [!] https://careers.unops.org/careersmarketplace/JobDetail?jobId=3903 | UNOPS | Programme Support Specialist | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2026-12-23)
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=1861 | UNOPS | Project Officer (UNEP Technology Needs Assessment, Copenhagen)
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=3817 | UNOPS | Project Management Support Officer (home-based retainer)
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2023 | UNOPS | Project Management Support Officer (Development & Special Initiatives)
-- [ ] https://careers.unido.org/job/Home-Based-Senior-Industrial-Corridor-Development-Consultant/1369619155/ | UNIDO | Senior Industrial Corridor Development Consultant (home-based)
+- [!] https://careers.unops.org/careersmarketplace/JobDetail?jobId=1861 | UNOPS | Project Officer (UNEP Technology Needs Assessment, Copenhagen) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
+- [!] https://careers.unops.org/careersmarketplace/JobDetail?jobId=3817 | UNOPS | Project Management Support Officer (home-based retainer) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
+- [!] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2023 | UNOPS | Project Management Support Officer (Development & Special Initiatives) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
+- [!] https://careers.unido.org/job/Home-Based-Senior-Industrial-Corridor-Development-Consultant/1369619155/ | UNIDO | Senior Industrial Corridor Development Consultant (home-based) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24). Search snippet indicates deadline 2026-10-15 (likely closed).
 <!-- Scan 2026-11-28 — Scheduled portal scan -->
-- [ ] https://careers.unido.org/job/THA-Other-cities-National-Project-Assistant/1376449155/ | UNIDO | National Project Assistant (Thailand) [nationals/permanent residents only]
-- [ ] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2929 | UNOPS | Climate Finance Specialist (Kyrgyz Republic)
-- [ ] https://careers.msci.com/job/data-and-operations/makati-city-manila/climate-data-specialist-analyst/2026-5735 | MSCI | Climate Data Specialist - Analyst (Manila)
+- [!] https://careers.unido.org/job/THA-Other-cities-National-Project-Assistant/1376449155/ | UNIDO | National Project Assistant (Thailand) [nationals/permanent residents only] | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
+- [!] https://careers.unops.org/careersmarketplace/JobDetail?jobId=2929 | UNOPS | Climate Finance Specialist (Kyrgyz Republic) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
+- [!] https://careers.msci.com/job/data-and-operations/makati-city-manila/climate-data-specialist-analyst/2026-5735 | MSCI | Climate Data Specialist - Analyst (Manila) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
 <!-- Scan 2026-11-17 — Scheduled portal scan -->
 - [x] #900 | https://unvacancies.org/jobs/climate-consultant-P-280917 | UN Secretariat | Climate Consultant | 3.5/5 | PDF (no)
 - [x] #901 | https://unvacancies.org/jobs/unep-feb-laos-green-finance-analyst-P-279717 | UNEP | Green Finance Analyst (Green Budgeting) | 3.5/5 | PDF (no)
@@ -1904,9 +1904,9 @@
 - [x] #771 | https://unvacancies.org/jobs/consultant-to-support-directorate-for-climate-change-and-sustainable-development-IC-50429 | UNDP | Consultant – Climate Change and Sustainable Development (Montenegro) | 3.8/5 | PDF (no)
 - [x] #772 | https://careers.unops.org/careersmarketplace/JobDetail?jobId=2395 | UNOPS Bangkok | Project Management Support Associate (SEAETP Bangkok) | 2.5/5 | PDF (no)
 - [x] #773 | https://jobs.sea.deloitte.com/job/Bangkok-A%26A-Consultant-Senior-Consultant-%28Accounting-%26-Reporting-Assurance%29/1060032766/ | Deloitte Bangkok | A&A Consultant – Accounting & Reporting Assurance (Bangkok) | 1.5/5 | PDF (no)
-- [ ] https://careers.unido.org/job/Davao-City-Technical-Specialist-Industrial-Development/1363474955/ | UNIDO | Technical Specialist - Industrial Development (Davao, Philippines)
-- [ ] https://jobs.unicef.org/cw/en-us/job/588697/individual-consultant-climate-and-environment-consultant-unicef-regional-office-for-south-asia-remote-working | UNICEF | Individual Consultant - Climate and Environment (South Asia, remote)
-- [ ] https://www.climatepolicyinitiative.org/career/analyst-just-transition/ | CPI | Analyst - Just Transition
+- [!] https://careers.unido.org/job/Davao-City-Technical-Specialist-Industrial-Development/1363474955/ | UNIDO | Technical Specialist - Industrial Development (Davao, Philippines) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
+- [!] https://jobs.unicef.org/cw/en-us/job/588697/individual-consultant-climate-and-environment-consultant-unicef-regional-office-for-south-asia-remote-working | UNICEF | Individual Consultant - Climate and Environment (South Asia, remote) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
+- [!] https://www.climatepolicyinitiative.org/career/analyst-just-transition/ | CPI | Analyst - Just Transition | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
 - [ ] https://www.aiib.org/en/opportunities/career/job-vacancies/staff/job-details/senior-specialist-climate15.html | AIIB | (Senior) Specialist - Climate (Beijing)
 - [ ] https://www.aiib.org/en/opportunities/career/job-vacancies/staff/job-details/environment-specialist29.html | AIIB | Environment Specialist (Beijing)
 - [ ] https://www.adb.org/careers/260795 | ADB | Adaptation Solutions Specialist - Transport
