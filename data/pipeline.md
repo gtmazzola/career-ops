@@ -2,7 +2,6 @@
 
 ## Pendientes
 <!-- Scan 2026-12-25 — Scheduled portal scan (WebSearch only; freshness unverified) -->
-- [ ] https://climatechangejobs.com/jobs/397041058-consulting-associate-corporate-sustainability-and-climate-change | ERM | Consulting Associate – Corporate Sustainability and Climate Change (Hong Kong)
 - [!] https://www.eco-business.com/jobs/intelligence-researcher-writer-sg-my-ph-hk/ | Eco-Business | Intelligence Researcher / Writer (SG / MY / PH / HK) | FAILED: JD unretrievable (host blocked by session network policy; WebSearch snippet only, listed 2026-04-20, open status unconfirmed)
 - [!] https://www.careers-page.com/azeus-systems-limited/job/QYXW3865 | Azeus Systems | ESG Specialist | FAILED: JD unretrievable (host blocked; WebSearch shows several Azeus ESG Specialist variants 1-5 yrs exp, cannot identify this posting's requirements)
 - [!] https://apply.workable.com/influencemap/jobs/view/041F22D15C.md | InfluenceMap | Analyst, Climate Change Think Tank, Japan-based | FAILED: JD unretrievable (host blocked; WebSearch snippet only; Japan right-to-work required, open status unconfirmed)
@@ -1909,17 +1908,10 @@
 - [!] https://careers.unido.org/job/Davao-City-Technical-Specialist-Industrial-Development/1363474955/ | UNIDO | Technical Specialist - Industrial Development (Davao, Philippines) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
 - [!] https://jobs.unicef.org/cw/en-us/job/588697/individual-consultant-climate-and-environment-consultant-unicef-regional-office-for-south-asia-remote-working | UNICEF | Individual Consultant - Climate and Environment (South Asia, remote) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
 - [!] https://www.climatepolicyinitiative.org/career/analyst-just-transition/ | CPI | Analyst - Just Transition | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, WebSearch snippets insufficient, 2026-12-24).
-- [ ] https://www.aiib.org/en/opportunities/career/job-vacancies/staff/job-details/senior-specialist-climate15.html | AIIB | (Senior) Specialist - Climate (Beijing)
-- [ ] https://www.aiib.org/en/opportunities/career/job-vacancies/staff/job-details/environment-specialist29.html | AIIB | Environment Specialist (Beijing)
-- [ ] https://www.adb.org/careers/260795 | ADB | Adaptation Solutions Specialist - Transport
-- [ ] https://www.adb.org/careers/260980 | ADB | Senior Infrastructure Specialist
-- [ ] https://www.adb.org/careers/260721 | ADB | Senior Financing Partnerships Assistant
-- [ ] https://untalent.org/jobs/programme-management-officer-1362 | UNEP | Programme Management Officer
-- [ ] https://untalent.org/jobs/e-t-consultant-industry-analysis | World Bank | E T Consultant - Industry Analysis
-- [ ] https://www.developmentaid.org/jobs/view/1781243/consultant-grade-2-environment-planning | DevelopmentAid | Consultant - Environment Planning
+- [!] https://untalent.org/jobs/programme-management-officer-1362 | UNEP | Programme Management Officer | FAILED: JD unretrievable (host blocked; WebSearch found no matching posting/details)
+- [!] https://untalent.org/jobs/e-t-consultant-industry-analysis | World Bank | E T Consultant - Industry Analysis | FAILED: JD unretrievable (host blocked; WebSearch found no matching posting/details)
 
 <!-- Scan 2026-12-15 — Scheduled portal scan -->
-- [ ] https://www.wri.org/careers/jobs/clean-energy-associate-2026-jr100592 | WRI | Clean Energy Associate
 - [ ] https://jobs.consultant.greenclimate.fund/job/Incheon%2C-South-Korea-%28ICN%29-Portfolio-Data-%26-Results-Consultant/1406759933/ | GCF | Portfolio Data and Results Consultant
 - [ ] https://www.impactpool.org/jobs/1228120 | ADB | Energy Specialist
 - [ ] https://www.impactpool.org/jobs/1197085 | ADB | Project Officer (Energy)
@@ -1928,6 +1920,16 @@
 - [ ] https://taraclimate.impactpool.org/vacancies/1111041 | Tara Climate Foundation | Senior Strategist Clean Energy
 
 ## Procesadas
+
+<!-- Auto-eval 2026-12-25 -->
+- [x] #914 | https://climatechangejobs.com/jobs/397041058-consulting-associate-corporate-sustainability-and-climate-change | ERM | Consulting Associate – Corporate Sustainability and Climate Change (Hong Kong) | 3.4/5 | PDF (no)
+- [x] #915 | https://www.aiib.org/en/opportunities/career/job-vacancies/staff/job-details/senior-specialist-climate15.html | AIIB | (Senior) Specialist - Climate (Beijing) | 1.8/5 | PDF (no)
+- [x] #916 | https://www.aiib.org/en/opportunities/career/job-vacancies/staff/job-details/environment-specialist29.html | AIIB | Environment Specialist (Beijing) | 1.6/5 | PDF (no)
+- [x] #917 | https://www.adb.org/careers/260795 | ADB | Adaptation Solutions Specialist - Transport | 2.2/5 | PDF (no)
+- [x] #918 | https://www.adb.org/careers/260980 | ADB | Senior Infrastructure Specialist | 2.0/5 | PDF (no)
+- [x] #919 | https://www.adb.org/careers/260721 | ADB | Senior Financing Partnerships Assistant | 2.4/5 | PDF (no)
+- [x] #921 | https://www.developmentaid.org/jobs/view/1781243/consultant-grade-2-environment-planning | DevelopmentAid | Consultant - Environment Planning | 1.5/5 | PDF (no)
+- [x] #920 | https://www.wri.org/careers/jobs/clean-energy-associate-2026-jr100592 | WRI | Clean Energy Associate | 3.5/5 | PDF (no)
 
 <!-- Auto-eval 2026-12-10 -->
 - [x] #639 | https://careers.unido.org/job/vienna-industrial-development-officer/1365510555/ | UNIDO | Industrial Development Officer (Vienna) | 2.5/5 | PDF ❌
