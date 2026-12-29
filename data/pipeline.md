@@ -2,7 +2,7 @@
 
 ## Pendientes
 <!-- Scan 2026-12-25 — Scheduled portal scan (WebSearch only; freshness unverified) -->
-- [ ] https://climatechangejobs.com/jobs/397041058-consulting-associate-corporate-sustainability-and-climate-change | ERM | Consulting Associate – Corporate Sustainability and Climate Change (Hong Kong)
+- [!] https://climatechangejobs.com/jobs/397041058-consulting-associate-corporate-sustainability-and-climate-change | ERM | Consulting Associate – Corporate Sustainability and Climate Change (Hong Kong) | FAILED: JD unretrievable (host blocked by session network policy; WebSearch only found a Climatebase ERM HK listing with a 2024-12-20 deadline, likely expired/different posting, 2026-12-29)
 - [!] https://www.eco-business.com/jobs/intelligence-researcher-writer-sg-my-ph-hk/ | Eco-Business | Intelligence Researcher / Writer (SG / MY / PH / HK) | FAILED: JD unretrievable (host blocked by session network policy; WebSearch snippet only, listed 2026-04-20, open status unconfirmed)
 - [!] https://www.careers-page.com/azeus-systems-limited/job/QYXW3865 | Azeus Systems | ESG Specialist | FAILED: JD unretrievable (host blocked; WebSearch shows several Azeus ESG Specialist variants 1-5 yrs exp, cannot identify this posting's requirements)
 - [!] https://apply.workable.com/influencemap/jobs/view/041F22D15C.md | InfluenceMap | Analyst, Climate Change Think Tank, Japan-based | FAILED: JD unretrievable (host blocked; WebSearch snippet only; Japan right-to-work required, open status unconfirmed)
