@@ -1,6 +1,10 @@
 # Pipeline — Pending Evaluation
 
 ## Pendientes
+<!-- Scan 2026-12-30 — Scheduled portal scan (WebSearch only; fetch hosts blocked, freshness unverified) -->
+- [!] https://climatebase.org/job/76265768/corporate-sustainability-and-climate-change-consultant | ERM | Corporate Sustainability and Climate Change Consultant (Bangkok; unverified) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippet only, 2026-12-30)
+- [!] https://climatebase.org/job/76101010/esgesg-disclosure-and-reporting-consultant | ERM | ESG/ESG Disclosure and Reporting Consultant (Tokyo query; unverified) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippet only, 2026-12-30)
+
 <!-- Scan 2026-12-25 — Scheduled portal scan (WebSearch only; freshness unverified) -->
 - [ ] https://climatechangejobs.com/jobs/397041058-consulting-associate-corporate-sustainability-and-climate-change | ERM | Consulting Associate – Corporate Sustainability and Climate Change (Hong Kong)
 - [!] https://www.eco-business.com/jobs/intelligence-researcher-writer-sg-my-ph-hk/ | Eco-Business | Intelligence Researcher / Writer (SG / MY / PH / HK) | FAILED: JD unretrievable (host blocked by session network policy; WebSearch snippet only, listed 2026-04-20, open status unconfirmed)
