@@ -1,6 +1,9 @@
 # Pipeline — Pending Evaluation
 
 ## Pendientes
+<!-- Scan 2026-12-31 — Scheduled portal scan (WebSearch only; fetch hosts blocked, freshness unverified) -->
+- [!] https://jobs.unicef.org/cw/en-us/job/576732 | UNICEF | Programme Specialist, Climate and Sustainable Environment (EAPRO Bangkok; temporary; unverified) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippet only, 2026-12-31)
+
 <!-- Scan 2026-12-30 — Scheduled portal scan (WebSearch only; fetch hosts blocked, freshness unverified) -->
 - [!] https://climatebase.org/job/76265768/corporate-sustainability-and-climate-change-consultant | ERM | Corporate Sustainability and Climate Change Consultant (Bangkok; unverified) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippet only, 2026-12-30)
 - [!] https://climatebase.org/job/76101010/esgesg-disclosure-and-reporting-consultant | ERM | ESG/ESG Disclosure and Reporting Consultant (Tokyo query; unverified) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippet only, 2026-12-30)
