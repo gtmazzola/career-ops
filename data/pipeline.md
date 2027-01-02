@@ -2,15 +2,15 @@
 
 ## Pendientes
 <!-- Scan 2027-01-02 — Scheduled portal scan (WebSearch only; freshness unverified) -->
-- [ ] https://careers.unido.org/job/Vienna-Programme-Officer-(Results-and-Performance-Management)/1166250655 | UNIDO | Programme Officer (Results and Performance Management) (unverified; WebSearch only)
-- [ ] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1153031755 | UNIDO | Industrial Development Officer (unverified; WebSearch only)
-- [ ] https://careers.unido.org/job/Vienna-Associate-Programme-Expert/976609755/ | UNIDO | Associate Programme Expert (unverified; WebSearch only)
-- [ ] https://climatebase.org/job/74255273/early-career-consultant---emissions-and-climate | ERM | Early Career Consultant - Emissions and Climate (unverified; WebSearch only)
-- [ ] https://climatebase.org/job/52001676/consulting-associate--corporate-sustainability--climate-change | ERM | Consulting Associate - Corporate Sustainability & Climate Change (unverified; WebSearch only)
-- [ ] https://untalent.org/jobs/gcf-projects-specialist-consultant-2 | UN (untalent) | GCF Projects Specialist Consultant (unverified; WebSearch only)
-- [ ] https://untalent.org/jobs/consultant-for-climate-change-transparency | UNEP | Consultant for Climate Change Transparency (unverified; WebSearch only)
-- [ ] https://untalent.org/jobs/climate-transparency-officer-re-advertisement | UN (untalent) | Climate Transparency Officer (re-advertisement) (unverified; WebSearch only)
-- [ ] https://aiib.org/en/opportunities/career/job-vacancies/staff/job-details/Senior-Climate-Economist.html | AIIB | Senior Climate Economist (unverified; WebSearch only)
+- [!] https://careers.unido.org/job/Vienna-Programme-Officer-(Results-and-Performance-Management)/1166250655 | UNIDO | Programme Officer (Results and Performance Management) (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
+- [!] https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1153031755 | UNIDO | Industrial Development Officer (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
+- [!] https://careers.unido.org/job/Vienna-Associate-Programme-Expert/976609755/ | UNIDO | Associate Programme Expert (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
+- [!] https://climatebase.org/job/74255273/early-career-consultant---emissions-and-climate | ERM | Early Career Consultant - Emissions and Climate (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
+- [!] https://climatebase.org/job/52001676/consulting-associate--corporate-sustainability--climate-change | ERM | Consulting Associate - Corporate Sustainability & Climate Change (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
+- [!] https://untalent.org/jobs/gcf-projects-specialist-consultant-2 | UN (untalent) | GCF Projects Specialist Consultant (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
+- [!] https://untalent.org/jobs/consultant-for-climate-change-transparency | UNEP | Consultant for Climate Change Transparency (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
+- [!] https://untalent.org/jobs/climate-transparency-officer-re-advertisement | UN (untalent) | Climate Transparency Officer (re-advertisement) (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
+- [!] https://aiib.org/en/opportunities/career/job-vacancies/staff/job-details/Senior-Climate-Economist.html | AIIB | Senior Climate Economist (unverified; WebSearch only) | FAILED: JD unretrievable (host not in session network allowlist; WebFetch ENOTFOUND, 2027-01-02). Re-run when domain allowed
 <!-- Scan 2026-12-31 — Scheduled portal scan (WebSearch only; fetch hosts blocked, freshness unverified) -->
 - [!] https://jobs.unicef.org/cw/en-us/job/576732 | UNICEF | Programme Specialist, Climate and Sustainable Environment (EAPRO Bangkok; temporary; unverified) | FAILED: JD unretrievable (host not in session network allowlist; WebSearch snippet only, 2026-12-31)
 
